@@ -20,6 +20,8 @@ I'm  also extraordinarily allergic to dogs. As a kid, our family had two dogs, b
 
 ### Contact me
 
-[jinfanfrank@gmail.com](mailto:jinfanfrank@gmail.com)
+jinfanfrank [at] gmail [dot] com
+
+frank [dot] hu [at] yale [dot] edu
 
 <a href="https://instagram.com/frankly.hu">@frankly.hu</a>
