@@ -20,6 +20,7 @@ npm-debug.log*
 # Drafts / unpublished posts
 _posts/2025-08-09-wlgytanalysis.md
 _posts/2026-02-18-nostalgia.md
+_posts/2026-08-08-loneliness.md
 
 # Claude Code local config
 .claude/
@@ -37,3 +38,5 @@ Desktop.ini
 # Editor scratch files
 *.swp
 *~
+
+GemFile
