@@ -2,37 +2,31 @@
 <html lang="en">
   {% include head.html %}
   <body>
-    <div class="wrapper-masthead">
-      <div class="container">
-        <header class="masthead clearfix">
-          <a href="{{ site.baseurl }}/" class="site-avatar"><img src="{{ site.avatar }}" alt="{{ site.name }}" loading="lazy" /></a>
+    <div class="container">
+      <header class="masthead">
+        <a href="{{ site.baseurl }}/" class="site-id">
+          <img src="{{ site.avatar }}" alt="{{ site.name }}" />
+          <span class="site-name">{{ site.name }}</span>
+        </a>
 
-          <div class="site-info">
-            <h1 class="site-name"><a href="{{ site.baseurl }}/">{{ site.name }}</a></h1>
-            <p class="site-description">{{ site.header_description }}</p>
-          </div>
-
-          <nav>
-            <a href="{{ site.baseurl }}/">Home</a>
-            <a href="{{ site.baseurl }}/projects">Projects</a>
-            <a href="{{ site.baseurl }}/posts">Posts</a>
-            <a href="{{ site.baseurl }}/about">About Me</a>
-            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">Dark</button>
-          </nav>
-        </header>
-      </div>
+        <nav>
+          <a href="{{ site.baseurl }}/">Home</a>
+          <a href="{{ site.baseurl }}/projects">Projects</a>
+          <a href="{{ site.baseurl }}/posts">Posts</a>
+          <a href="{{ site.baseurl }}/about">About Me</a>
+          <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">Dark</button>
+        </nav>
+      </header>
     </div>
 
     <div id="main" role="main" class="container">
       {{ content }}
     </div>
 
-    <div class="wrapper-footer">
-      <div class="container">
-        <footer class="footer">
-          {% include svg-icons.html %}
-        </footer>
-      </div>
+    <div class="container">
+      <footer class="footer">
+        {% include svg-icons.html %}
+      </footer>
     </div>
 
     {% include analytics.html %}

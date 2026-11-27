@@ -3,43 +3,28 @@ layout: default
 ---
 
 <article class="post" itemscope itemtype="http://schema.org/BlogPosting">
-  <div class="post-header">
-    <table style="width: 100%;">
-      <tr>
-        <td style="text-align: left; vertical-align: bottom;">
-          <h1 class="post-title" itemprop="headline">{{ page.title }}</h1>
-        </td>
-        <td style="text-align: right; vertical-align: bottom; white-space: nowrap; font-size: 1rem;">
-          <div class="post-meta" style="display: flex; flex-direction: column; align-items: flex-end; gap: 0.2rem;">
-            <div class="post-date">{{ page.date | date: "%B %e, %Y" }}</div>
-            <div class="post-views" id="viewcount">Loading views...</div>
-          </div>
-        </td>
-      </tr>
-    </table>
-  </div>
-
-
-  <hr class="project-divider">
+  <header class="post-header">
+    <h1 class="post-title" itemprop="headline">{{ page.title }}</h1>
+    <p class="post-meta"><span class="post-date">{{ page.date | date: "%B %-d, %Y" }}</span> &middot; <span class="post-views" id="viewcount">Loading views&hellip;</span></p>
+  </header>
 
   <div class="entry" itemprop="articleBody">
     {{ content }}
   </div>
 
   {% if page.tags %}
-  <div class="post-tags" style="margin-top: 10px;">
-    <strong>Tags:</strong>
+  <p class="post-tags">
+    Tags:
     {% for tag in page.tags %}
       <a href="{{ '/posts/?tag=' | append: tag | relative_url }}" class="tag-link">{{ tag }}</a>{% unless forloop.last %}, {% endunless %}
     {% endfor %}
-  </div>
+  </p>
   {% endif %}
 
-  <div class="back-link" style="margin-top: 20px;">
+  <p class="back-link">
     <a href="{{ '/posts' | relative_url }}">&larr; Back to Posts</a>
-  </div>
+  </p>
 
-  <br><br><br>
 
   {% include disqus.html %}
 
@@ -48,7 +33,7 @@ layout: default
     fetch(`https://view-counter.jinfanfrankhu.workers.dev/?page=${encodeURIComponent(pagePath)}`)
       .then(res => res.json())
       .then(data => {
-        document.getElementById("viewcount").innerText = `${data.views} views 👁️`;
+        document.getElementById("viewcount").innerText = `${data.views} views`;
       })
       .catch(err => {
         console.error("Failed to fetch view count:", err);
