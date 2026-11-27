@@ -18,6 +18,7 @@ const posts = [
     {
       title: {{ post.title | jsonify }},
       url: {{ post.url | relative_url | jsonify }},
+      date: {{ post.date | date: "%b %-d, %Y" | jsonify }},
       tags: {{ post.tags | jsonify }},
       minutes: {{ post.content | number_of_words | divided_by:250 | ceil }}
     },
@@ -64,13 +65,13 @@ function renderPosts(filterTag = null) {
       // Create cat bullet image
       const img = document.createElement('img');
       img.src = `/images/cat${catIndex}.png`;
-      img.alt = `cat ${catIndex}`;
+      img.alt = '';
       img.className = 'cat-bullet';
 
       // Create post link
       const a = document.createElement('a');
       a.href = post.url;
-      a.innerHTML = `<strong>${post.title}</strong>`;
+      a.textContent = post.title;
 
       // Wrap in post content div
       const div = document.createElement('div');
@@ -80,7 +81,7 @@ function renderPosts(filterTag = null) {
       // Add read time
       const readTime = document.createElement('span');
       readTime.className = 'read-time';
-      readTime.textContent = `~${post.minutes} min read`;
+      readTime.textContent = `${post.date} · ~${post.minutes} min read`;
       div.appendChild(readTime);
 
       // Combine all
