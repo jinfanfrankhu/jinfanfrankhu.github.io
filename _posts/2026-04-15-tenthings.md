@@ -7,6 +7,7 @@ description: "A slice-of-life list of ten things on a busy April day — cycling
 tags:
  - "Little Things"
  - "Andover"
+ - "List"
 ---
 
 1. I can be shamelessly unoriginal; even this blog post idea was stolen from another.
