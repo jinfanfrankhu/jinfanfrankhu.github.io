@@ -254,6 +254,12 @@ ul.custom-post-list,
   .read-time { margin-top: 2px; }
 }
 
+/* Center images inside post bodies */
+.entry img {
+  display: block;
+  margin: 1.5em auto;
+}
+
 /* Tag filter chips */
 
 #tag-buttons {
