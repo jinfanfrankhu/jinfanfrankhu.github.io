@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bayesian Updating: Realigning Myself"
+title: "Realigning Myself"
 date: 2026-11-30
 permalink: /posts/realignment
 description: "Frank Hu on how arriving at Yale and discovering AI alignment exposed the misspecified reward function behind his high school years, and what he is optimizing for now."
