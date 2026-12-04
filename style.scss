@@ -255,7 +255,7 @@ ul.custom-post-list,
 }
 
 /* Center images inside post bodies */
-.entry img {
+.entry img:not(.cat-bullet) {
   display: block;
   margin: 1.5em auto;
 }
