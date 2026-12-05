@@ -44,9 +44,12 @@ In conclusion: listeners agree on what a "gay voice" sounds like, but that agree
 
 This work was presented at New Ways of Analyzing Variation (NWAV54) hosted at the University of Montreal, and Lavender Linguistics 32 hosted at the University of Edinburgh.
 
-Poster can be found here (<a href="{{ "/images/projects/gayvoice/NWAV54_poster.pdf" | relative_url }}" target="_blank" rel=noreferrer noopener>NWAV54 poster, PDF</a>)
+[NWAV Poster](https://jinfanhu.com/images/projects/gayvoice/NWAV54_poster.pdf)
 
-Code: https://github.com/jinfanfrankhu/perceived-gay-voice-study/tree/main/F25
-Dataplots: https://github.com/jinfanfrankhu/perceived-gay-voice-study/tree/main/F25/outputs
+[Lavender Linguistics Presentation](https://lavlang32.ppls.ed.ac.uk/?confab_session=gen-z-bisexuals-less-invisible-than-misperceived-a-gay-voice-study-of-a-spectrum-of-sexual-attractions)
+
+[Code](https://github.com/jinfanfrankhu/perceived-gay-voice-study/tree/main/F25)
+
+[Dataplots](https://github.com/jinfanfrankhu/perceived-gay-voice-study/tree/main/F25/outputs)
 
 ![Frank with his poster at NWAV54, Université de Montréal]({{ "/images/projects/gayvoice/nwav54_poster_photo.jpg" | relative_url }})
