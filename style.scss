@@ -287,6 +287,51 @@ ul.custom-post-list,
   }
 }
 
+/* Reads (bookshelf) */
+
+#reads-list {
+  list-style: none;
+  padding: 0;
+}
+
+.read-item {
+  margin-bottom: 1.2em;
+  line-height: 1.35;
+
+  &[hidden] { display: none; }
+}
+
+.read-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+}
+
+.read-type {
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0 8px;
+  color: var(--text-secondary);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.read-meta {
+  display: block;
+  margin-top: 2px;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+.read-note {
+  margin: 0.3em 0 0;
+  font-size: 0.95rem;
+}
+
+.read-empty { color: var(--text-secondary); }
+
 /* Project cards */
 
 .project-card { margin-bottom: 2.5em; }

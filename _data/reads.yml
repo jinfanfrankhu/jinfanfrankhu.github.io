@@ -1,0 +1,31 @@
+# Reads — the bookshelf rendered at /reads/
+#
+# One entry per thing read. Entries show on the page in the order written here,
+# so put the newest at the top. Only `title` is required.
+#
+#   - title: "Thinking, Fast and Slow"
+#     author: "Daniel Kahneman"
+#     type: Book                 # Book, Essay, Paper, Article, Poem, ... (free text)
+#     year: 2011                 # year published
+#     read: 2026-11              # when you read it (any text, e.g. 2026-11 or "Summer 2025")
+#     url: https://example.com   # external link (good for essays and papers)
+#     tags:
+#       - "Psychology"
+#       - "Decision Making"
+#     note: "A one-line take, shown under the entry."
+#     notes: thinking-fast-and-slow
+#
+# `notes` is only for things you have a lot to say about. Set it to a slug, then
+# create _reads/<slug>.md, e.g. _reads/thinking-fast-and-slow.md:
+#
+#   ---
+#   layout: read
+#   description: "1–2 sentences for SEO and social cards."
+#   ---
+#   Your write-up here.
+#
+# The write-up lives at /reads/<slug>/ and takes its title, author and tags from
+# the entry here, so there is nothing to duplicate. The title on /reads/ links to
+# it once the file exists.
+
+[]

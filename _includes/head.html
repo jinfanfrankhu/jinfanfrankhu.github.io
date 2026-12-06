@@ -1,20 +1,28 @@
 <head>
+  {%- comment -%} Reads write-ups take title and tags from their _data/reads.yml entry {%- endcomment -%}
+  {%- assign page_title = page.title -%}
+  {%- assign page_tags = page.tags -%}
+  {%- if page.layout == 'read' -%}
+    {%- assign read_entry = site.data.reads | where: "notes", page.slug | first -%}
+    {%- if read_entry.title -%}{%- assign page_title = read_entry.title -%}{%- endif -%}
+    {%- if read_entry.tags -%}{%- assign page_tags = read_entry.tags -%}{%- endif -%}
+  {%- endif %}
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>{% if page.url == '/' %}Jinfan Frank Hu | Computational Linguistics & AI Student{% elsif page.title %}{{ page.title }} – {{ site.name }}{% else %}{{ site.name }}{% endif %}</title>
+  <title>{% if page.url == '/' %}Jinfan Frank Hu | Computational Linguistics & AI Student{% elsif page_title %}{{ page_title }} – {{ site.name }}{% else %}{{ site.name }}{% endif %}</title>
   <meta name="description" content="{{ page.description | default: site.seo_description }}">
   <meta name="author" content="Jinfan Frank Hu">
-  <meta name="keywords" content="{% if page.tags %}{{ page.tags | join: ', ' }}, {% endif %}Jinfan Frank Hu, Yale University, Phillips Academy Andover, computational linguistics, AI research, NLP{% if page.layout == 'project' %}, programming projects{% endif %}">
+  <meta name="keywords" content="{% if page_tags %}{{ page_tags | join: ', ' }}, {% endif %}Jinfan Frank Hu, Yale University, Phillips Academy Andover, computational linguistics, AI research, NLP{% if page.layout == 'project' %}, programming projects{% endif %}">
   <meta name="robots" content="index, follow">
 
   <!-- Open Graph for LinkedIn, Facebook, Discord -->
-  <meta property="og:title" content="{{ page.title | default: site.title | escape}}">
+  <meta property="og:title" content="{{ page_title | default: site.title | escape}}">
   <meta property="og:description" content="{{ page.description | default: site.seo_description }}">
   <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
   <meta property="og:image" content="{{ site.url }}{{ page.image | default: '/images/ProfileCollage.jpg' }}">
-  <meta property="og:image:alt" content="{% if page.image %}{{ page.title }}{% else %}{{ site.name }} - {{ site.header_description }}{% endif %}">
+  <meta property="og:image:alt" content="{% if page.image %}{{ page_title }}{% else %}{{ site.name }} - {{ site.header_description }}{% endif %}">
   <meta property="og:site_name" content="{{ site.name }}">
   {% if page.layout == 'post' %}<meta property="article:author" content="Jinfan Frank Hu">
   <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
@@ -22,10 +30,10 @@
 
   <!-- Twitter Card (used by X, some Discord embeds) -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{{ page.title | default: site.title | escape}}">
+  <meta name="twitter:title" content="{{ page_title | default: site.title | escape}}">
   <meta name="twitter:description" content="{{ page.description | default: site.seo_description }}">
   <meta name="twitter:image" content="{{ site.url }}{{ page.image | default: '/images/ProfileCollage.jpg' }}">
-  <meta name="twitter:image:alt" content="{% if page.image %}{{ page.title }}{% else %}{{ site.name }} - {{ site.header_description }}{% endif %}">
+  <meta name="twitter:image:alt" content="{% if page.image %}{{ page_title }}{% else %}{{ site.name }} - {{ site.header_description }}{% endif %}">
   <meta name="twitter:site" content="@{{ site.footer-links.twitter | default: 'jinfanfrankhu' }}">
   <meta name="twitter:creator" content="@{{ site.footer-links.twitter | default: 'jinfanfrankhu' }}">
 
