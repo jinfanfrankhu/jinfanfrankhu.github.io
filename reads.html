@@ -10,6 +10,7 @@ description: "Books, essays, and papers Jinfan Frank Hu has read, sorted by topi
 
   <span class="reads-title-actions" id="reads-title-actions">
     <button type="button" id="reads-shuffle" class="reads-btn">Shuffle</button>
+    <button type="button" id="reads-show-tags" class="reads-btn" aria-pressed="false">Show tags</button>
     <button type="button" id="reads-tools-toggle" class="reads-btn" aria-controls="reads-tools" aria-expanded="false">Show search</button>
   </span>
 
@@ -33,7 +34,7 @@ description: "Books, essays, and papers Jinfan Frank Hu has read, sorted by topi
         <option value="read-desc">Recently read</option>
       </select>
       <span class="reads-buttons" id="reads-buttons">
-        <button type="button" id="reads-tags-toggle" class="reads-btn" aria-controls="tag-buttons" aria-expanded="false">See tags</button>
+        <button type="button" id="reads-tags-toggle" class="reads-btn" aria-controls="tag-buttons" aria-expanded="false">Sort by tags</button>
       </span>
     </div>
   </div>
@@ -44,37 +45,8 @@ description: "Books, essays, and papers Jinfan Frank Hu has read, sorted by topi
 
   <ul id="reads-list">
     {% for item in reads %}
-      {% assign doc = nil %}
-      {% if item.notes %}{% assign doc = site.reads | where: "slug", item.notes | first %}{% endif %}
-      {% assign authors = item.author | join: "|" | split: "|" %}
-      {% assign has_author = false %}{% if authors.size > 0 %}{% assign has_author = true %}{% endif %}
-      <li class="read-item"
-          data-title="{{ item.title | escape }}"
-          data-authors="{{ authors | jsonify | escape }}"
-          data-type="{{ item.type | escape }}"
-          data-year="{{ item.year | jsonify | escape }}"
-          data-read="{{ item.read | escape }}"
-          data-tags="{{ item.tags | default: empty | jsonify | escape }}">
-        <div class="read-head">
-          {% if doc %}
-            <a class="read-title" href="{{ doc.url | relative_url }}">{{ item.title }}</a>
-          {% elsif item.url %}
-            <a class="read-title" href="{{ item.url }}" target="_blank" rel="noopener">{{ item.title }}</a>
-          {% else %}
-            <span class="read-title">{{ item.title }}</span>
-          {% endif %}
-          {% if item.type %}<span class="read-type">{{ item.type }}</span>{% endif %}
-        </div>
-        {% if has_author or item.year or item.read or doc %}
-        <span class="read-meta"{% if authors.size > 3 %} title="{{ authors | join: ', ' | escape }}"{% endif %}>
-          {%- if has_author -%}{% include read-authors.html author=item.author %}{%- endif -%}
-          {%- if item.year -%}{% if has_author %}, {% endif %}{% include read-year.html year=item.year %}{%- endif -%}
-          {%- if item.read -%}{% if has_author or item.year %} &middot; {% endif %}read {{ item.read }}{%- endif -%}
-          {%- if doc -%}{% if has_author or item.year or item.read %} &middot; {% endif %}<a href="{{ doc.url | relative_url }}">my notes</a>{% if item.url %} &middot; <a href="{{ item.url }}" target="_blank" rel="noopener">source</a>{% endif %}{%- endif -%}
-        </span>
-        {% endif %}
-        {% if item.note %}<p class="read-note">{{ item.note }}</p>{% endif %}
-      </li>
+      {% assign cat = forloop.index0 | modulo: 4 | plus: 1 %}
+      {% include read-item.html item=item cat=cat %}
     {% endfor %}
   </ul>
   {% else %}
@@ -226,6 +198,18 @@ description: "Books, essays, and papers Jinfan Frank Hu has read, sorted by topi
     else if (mode === 'year-desc') items.sort((a, b) => missingLast(a.year, b.year, () => b.year - a.year));
     else if (mode === 'read-desc') items.sort((a, b) => missingLast(a.read || null, b.read || null, () => b.read.localeCompare(a.read)));
     items.forEach(it => list.appendChild(it.el));
+    recat();
+  }
+
+  // Cat bullets cycle 1–4 down the visible entries, like on /posts/
+  function recat() {
+    let n = 0;
+    items.forEach(it => {
+      if (it.el.hidden) return;
+      const img = it.el.querySelector('.cat-bullet');
+      if (img) img.src = `/images/cat${n % 4 + 1}.png`;
+      n++;
+    });
   }
 
   sortItems();
@@ -246,6 +230,7 @@ description: "Books, essays, and papers Jinfan Frank Hu has read, sorted by topi
     render: shown => {
       const visible = new Set(shown);
       items.forEach(it => { it.el.hidden = !visible.has(it); });
+      recat();
     }
   });
 
@@ -275,7 +260,7 @@ description: "Books, essays, and papers Jinfan Frank Hu has read, sorted by topi
 
   // Tags: closed by default, open if remembered or if the URL selects tags
   toggler(document.getElementById('reads-tags-toggle'), document.getElementById('tag-buttons'),
-    'reads-tags-open', ['See tags', 'Hide tags'],
+    'reads-tags-open', ['Sort by tags', 'Sort by tags'],
     store.get('reads-tags-open') === '1' || filter.selected.size > 0);
 
   // Whole search/sort panel: closed by default (open if remembered, or if the
@@ -289,6 +274,18 @@ description: "Books, essays, and papers Jinfan Frank Hu has read, sorted by topi
   toggler(toolsBtn, document.getElementById('reads-tools'),
     'reads-tools-open', ['Show search', 'Hide search'],
     store.get('reads-tools-open') === '1' || filter.selected.size > 0);
+
+  // Show tags: adds a "tag | tag" line under each entry
+  const showTagsBtn = document.getElementById('reads-show-tags');
+  function setShowTags(on, save) {
+    list.classList.toggle('show-tags', on);
+    showTagsBtn.textContent = on ? 'Hide tags' : 'Show tags';
+    showTagsBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    showTagsBtn.classList.toggle('active', on);
+    if (save) store.set('reads-show-tags', on ? '1' : '0');
+  }
+  showTagsBtn.addEventListener('click', () => setShowTags(!list.classList.contains('show-tags'), true));
+  setShowTags(store.get('reads-show-tags') === '1', false);
 
   sortEl.addEventListener('change', sortItems);
   shuffleBtn.addEventListener('click', () => {

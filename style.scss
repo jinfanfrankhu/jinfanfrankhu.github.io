@@ -309,16 +309,25 @@ ul.custom-post-list,
 
 /* Reads (bookshelf) */
 
-#reads-list {
+#reads-list,
+.random-reads {
   list-style: none;
   padding: 0;
 }
 
 .read-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
   margin-bottom: 1.2em;
   line-height: 1.35;
 
   &[hidden] { display: none; }
+}
+
+.read-body {
+  flex: 1;
+  min-width: 0;
 }
 
 .read-head {
@@ -336,6 +345,16 @@ ul.custom-post-list,
   font-size: 0.7rem;
   text-transform: uppercase;
   letter-spacing: 0.04em;
+
+  /* Sits at the end of the author/year/read line */
+  .read-meta & {
+    display: inline-block;
+    margin-left: 4px;
+    font-size: 0.65rem;
+    line-height: 1.5;
+    white-space: nowrap;
+    vertical-align: 1px;
+  }
 }
 
 .read-meta {
@@ -344,6 +363,16 @@ ul.custom-post-list,
   color: var(--text-secondary);
   font-size: 0.85rem;
 }
+
+/* "tag | tag" line, shown when Show tags is on */
+.read-tags {
+  display: none;
+  margin-top: 1px;
+  color: var(--text-secondary);
+  font-size: 0.72rem;
+}
+
+#reads-list.show-tags .read-tags { display: block; }
 
 .read-note {
   margin: 0.3em 0 0;

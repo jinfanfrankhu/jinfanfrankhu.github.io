@@ -17,6 +17,37 @@
   {% endfor %}
 </ul>
 
+<h2>Random Reads</h2>
+<!-- Every read is rendered; the script below shows 3 at random on each visit
+     (without JavaScript, the first 3 show) -->
+<ul class="random-reads" id="random-reads">
+  {% for item in site.data.reads %}
+    {% assign cat = forloop.index0 | modulo: 4 | plus: 1 %}
+    {% if forloop.index > 3 %}{% assign hide = true %}{% else %}{% assign hide = false %}{% endif %}
+    {% include read-item.html item=item cat=cat hidden=hide %}
+  {% endfor %}
+</ul>
+
+<script>
+(function() {
+  const list = document.getElementById('random-reads');
+  if (!list) return;
+  const items = Array.from(list.children);
+  for (let i = items.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [items[i], items[j]] = [items[j], items[i]];
+  }
+  items.forEach((li, i) => {
+    li.hidden = i >= 3;
+    if (i < 3) {
+      list.appendChild(li);
+      const img = li.querySelector('.cat-bullet');
+      if (img) img.src = `/images/cat${i + 1}.png`;
+    }
+  });
+})();
+</script>
+
 <h2>A Recent Project</h2>
 <div class="project-card">
   <a href="https://jinfanhu.com/projects/gay-voice">
