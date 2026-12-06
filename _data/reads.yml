@@ -576,6 +576,7 @@
     - "AI"
     - "LessWrong"
     - "MIRI"
+    - "Anthropic"
 
  - title: "Greek Lessons"
    author: "Han Kang"
@@ -681,6 +682,7 @@
     - "AI"
     - "Future"
     - "METR"
+    - "Anthropic"
 
  - title: "The Little Prince"
    author: "Antoine de Saint-Exupery"
@@ -819,6 +821,49 @@
    tags:
     - "Religion"
     - "Classics"
+  
+ - title: "What is the likelihood that civilizational collapse would directly lead to human extinction (within decades)?"
+   author: "Luisa Rodriguez"
+   type: Blog
+   year: 2020
+   read: 2026-12
+   url: https://forum.effectivealtruism.org/posts/GsjmufaebreiaivF7/what-is-the-likelihood-that-civilizational-collapse-would
+   tags:
+    - Future
+    - Dystopia
+    - Effective Altruism
+  
+ - title: "Extreme power concentration"
+   author: "Rose Hadshar"
+   type: Blog
+   year: 2025
+   read: 2026-12
+   url: https://80000hours.org/problem-profiles/extreme-power-concentration/
+   tags:
+    - Future
+    - AI
+    - AI Safety
+    - Effective Altruism
+    - Power
+  
+ - title: "Sleep Paralysis, Heaven, and Augustin-Louis Cauchy"
+   author: "Claire Wang"
+   type: Blog
+   year: 2026
+   read: 2026-12
+   url: https://claireywang.substack.com/p/sleep-paralysis-heaven-and-augustin
+   tags:
+    - Religion
+  
+ - title: "Death and the Internet"
+   author: "Maggie Fulop"
+   type: Blog
+   year: 2026
+   read: 2026-12
+   url: https://maggieonethousand.substack.com/p/death-and-the-internet
+   tags:
+    - Ethics
+    - Philosophy
 
 # Reads — the bookshelf rendered at /reads/
 #
