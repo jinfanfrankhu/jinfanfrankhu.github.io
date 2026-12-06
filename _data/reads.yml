@@ -812,6 +812,13 @@
     - "Power"
     - "Future"
 
+ - title: "The Old Testament"
+   type: Book
+   read: 2022
+   tags:
+    - "Religion"
+    - "Classics"
+
 # Reads — the bookshelf rendered at /reads/
 #
 # One entry per thing read. The page shuffles them, so order here doesn't
