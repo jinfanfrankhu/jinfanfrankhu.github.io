@@ -6,6 +6,7 @@ description: "Books, essays, and papers Jinfan Frank Hu has read, sorted by topi
 ---
 <div class="tag-hub">
   <div id="tag-buttons"></div>
+  <p id="tag-status" class="tag-status" aria-live="polite"></p>
 
   {% assign reads = site.data.reads %}
   {% if reads and reads.size > 0 %}
@@ -41,38 +42,24 @@ description: "Books, essays, and papers Jinfan Frank Hu has read, sorted by topi
   {% endif %}
 </div>
 
+{% include tag-filter.html %}
+
 <script>
 (function() {
-  const items = Array.from(document.querySelectorAll('#reads-list .read-item'));
-  items.forEach(li => { li._tags = JSON.parse(li.dataset.tags || '[]'); });
+  const items = Array.from(document.querySelectorAll('#reads-list .read-item')).map(li => ({
+    el: li,
+    tags: JSON.parse(li.dataset.tags || '[]')
+  }));
 
-  // Count tag frequencies and build chips, most common first
-  const tagCounts = {};
-  items.forEach(li => li._tags.forEach(t => { tagCounts[t] = (tagCounts[t] || 0) + 1; }));
-  const tagButtonsDiv = document.getElementById('tag-buttons');
-  Object.keys(tagCounts)
-    .sort((a, b) => tagCounts[b] - tagCounts[a] || a.localeCompare(b))
-    .forEach(tag => {
-      const btn = document.createElement('button');
-      btn.innerText = `${tag} (${tagCounts[tag]})`;
-      btn.dataset.tag = tag;
-      tagButtonsDiv.appendChild(btn);
-    });
-
-  function render(filterTag) {
-    items.forEach(li => {
-      li.hidden = !!filterTag && !li._tags.includes(filterTag);
-    });
-    tagButtonsDiv.querySelectorAll('button').forEach(btn => {
-      btn.classList.toggle('active', btn.dataset.tag === filterTag);
-    });
-  }
-
-  const defaultTag = new URLSearchParams(window.location.search).get('tag');
-  if (defaultTag && tagCounts[defaultTag]) render(defaultTag);
-
-  tagButtonsDiv.addEventListener('click', e => {
-    if (e.target.tagName === 'BUTTON') render(e.target.dataset.tag);
+  TagFilter({
+    container: document.getElementById('tag-buttons'),
+    status: document.getElementById('tag-status'),
+    items: items,
+    render: shown => {
+      const visible = new Set(shown);
+      items.forEach(it => { it.el.hidden = !visible.has(it); });
+    },
+    noun: ['read', 'reads']
   });
 })();
 </script>

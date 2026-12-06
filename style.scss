@@ -284,7 +284,26 @@ ul.custom-post-list,
       border-color: var(--chip-active-bg);
       color: var(--chip-active-text);
     }
+
+    /* Selecting this tag too would leave no matches */
+    &.empty { opacity: 0.4; }
+
+    &.tag-clear {
+      border-style: dashed;
+
+      &[hidden] { display: none; }
+    }
   }
+}
+
+#tag-buttons:has(+ .tag-status:not(:empty)) { margin-bottom: 0.8em; }
+
+.tag-status {
+  margin: 0 0 1.5em;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+
+  &:empty { display: none; }
 }
 
 /* Reads (bookshelf) */
