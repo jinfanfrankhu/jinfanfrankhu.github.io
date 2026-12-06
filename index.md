@@ -1,6 +1,6 @@
 <p>I'm a student at Yale University thinking of majoring in any of Math, CS, and linguistics. I like writing, I like cats, and I like learning. As of recent, I've been motivated by AI safety.
 
-<p>Check out my <a href="/about">about me</a>, <a href="/projects">projects</a>, or some of my <a href="/posts">posts</a>.</p>
+<p>Check out what I've been <a href="/reads">reading</a>, my <a href="/projects">projects</a>, some of my <a href="/posts">posts</a>, or more <a href="/about">about me</a>.</p>
 
 <!-- Recent posts as a standalone section -->
 <h2>Recent Posts</h2>
