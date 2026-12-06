@@ -8,8 +8,8 @@ layout: default
   <header class="post-header">
     <h1 class="post-title" itemprop="headline">{{ title }}</h1>
     <p class="post-meta">
-      {%- if entry.author -%}{{ entry.author }}{%- endif -%}
-      {%- if entry.year -%}{% if entry.author %}, {% endif %}{{ entry.year }}{%- endif -%}
+      {%- if entry.author -%}{% include read-authors.html author=entry.author full=true %}{%- endif -%}
+      {%- if entry.year -%}{% if entry.author %}, {% endif %}{% include read-year.html year=entry.year %}{%- endif -%}
       {%- if entry.type -%}{% if entry.author or entry.year %} &middot; {% endif %}{{ entry.type }}{%- endif -%}
       {%- if entry.url %} &middot; <a href="{{ entry.url }}" target="_blank" rel="noopener">source</a>{%- endif -%}
       {%- if entry.author or entry.year or entry.type or entry.url %} &middot; {% endif -%}

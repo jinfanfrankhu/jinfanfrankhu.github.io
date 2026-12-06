@@ -1,12 +1,648 @@
+ - title: "Intelligence as a Resource"
+   author: "Sebastien Krier"
+   type: Paper
+   year: 2026
+   read: 2026-12
+   url: https://arxiv.org/abs/2612.04545
+   tags:
+    - "AI"
+    - "AI Safety"
+    - "Intelligence"
+    - "arXiv"
+    - "Future"
+
+ - title: "Homo Deus"
+   author: "Yuval NOah Harari"
+   type: Book
+   year: 2016
+   read: 2026-11
+   tags:
+    - "Future"
+    - "History"
+
+ - title: "Never Let Me Go"
+   author: "Kazuo Ishiguro"
+   type: Book
+   year: 2005
+   read: 2024-12
+   tags:
+    - "Fiction"
+    - "Novel"
+  
+ - title: "One Hundred Years of Solitude"
+   author: "Gabriel Garcia Marquez"
+   type: Book
+   year: 1967
+   read: 2024-06
+   tags:
+    - "Fiction"
+    - "Novel"
+  
+ - title: "East of Eden"
+   author: "John Steinbeck"
+   type: Book
+   year: 1952
+   read: 2026-07
+   tags:
+    - "Fiction"
+    - "Novel"
+  
+ - title: "Pachinko"
+   author: "Min Jin Lee"
+   type: Book
+   year: 2017
+   read: 2026-08
+   tags:
+    - "Fiction"
+    - "Novel"
+  
+ - title: "Alyosha the Pot"
+   author: "Leo Tolstoy"
+   type: Short Story
+   year: 1905
+   read: 2026-10
+   tags:
+    - "Fiction"
+    - "Russian Literature"
+  
+ - title: "The Death of Ivan Ilyich"
+   author: "Leo Tolstoy"
+   type: Book
+   year: 1886
+   read: 2025-04
+   tags: 
+    - "Fiction"
+    - "Russian Literature"
+  
+ - title: "Crime and Punishment"
+   author: "Fyodor Dostoyevsky"
+   type: Book
+   year: 1866
+   read: 2024-07
+   tags:
+    - "Fiction"
+    - "Russian Literature"
+
+ - title: "Fates and Furies"
+   author: "Lauren Groff"
+   type: Book
+   year: 2015
+   read: 2025-10
+   tags:
+    - "Fiction"
+  
+ - title: "Gone with the Wind"
+   author: "Margaret Mitchell"
+   type: Book
+   year: 1936
+   read: 2023-08
+   tags:
+    - "Fiction"
+  
+ - title: "Making Amends: Atonement in Morality, Law and Politics"
+   author: "Linda Radzik"
+   type: Book
+   year: 2008
+   read: 2026-02
+   tags:
+    - "Philosophy"
+
+ - title: "Forgiveness, Resentment, and Hatred"
+   author: "Jean Hampton"
+   type: Essay
+   year: 1988
+   read: 2026-01
+   tags:
+    - "Philosophy"
+
+ - title: "Their Eyes Were Watching God"
+   author: "Zora Neale Hurston"
+   type: Book
+   year: 1937
+   read: 2026-01
+   tags:
+    - "Fiction"
+
+ - title: "Salvage the Bones"
+   author: "Jesmyn Ward"
+   type: Book
+   year: 2011
+   read: 2025-02
+   tags:
+    - "Fiction"
+  
+ - title: "Plato's Key"
+   author: 
+    - "Vivien Cheng"
+    - "Jerry Liu"
+    - "Morris Yau"
+    - "Chris Re"
+   type: Blog
+   year: 2026
+   read: 2026-12
+   url: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key
+   tags:
+    - "AI"
+    - "AI Research"
+  
+ - title: "AI 2027"
+   author:
+    - "Daniel Kokotajlo"
+    - "Scott Alexander"
+    - "Thomas Larsen"
+    - "Eli Lifland"
+    - "Romeo Dean"
+   type: Blog
+   year: 2026
+   read: 2026-12
+   url: https://ai-2027.com/
+   tags: 
+    - "AI"
+    - "Future"
+    - "AI Safety"
+  
+ - title: "Wide Sargasso Sea"
+   author: "Jean Rhys"
+   type: Book
+   year: 1966
+   read: 2025-02
+   tags:
+    - "Fiction"
+
+ - title: "The Wealth of Nations"
+   author: "Adam Smith"
+   type: Book
+   year: 1776
+   read: 2023-06
+   tags:
+    - "Economics"
+    - "Power"
+
+ - title: "The Merchant of Venice"
+   author: "William Shakespeare"
+   type: Play
+   year: 1596
+   read: 2026-05
+   tags:
+    - "Fiction"
+  
+ - title: "Measure for Measure"
+   author: "William Shakespeare"
+   type: Play
+   year: 1602
+   read: 2026-04
+   tags:
+    - "Fiction"
+
+ - title: "Macbeth"
+   author: "William Shakespeare"
+   type: Play
+   year: 1606
+   read: 2023-12
+   tags: 
+    - "Fiction"
+  
+ - title: "Othello"
+   author: "William Shakespeare"
+   type: Play
+   year: 1603
+   read: 2026-06
+   tags:
+    - "Fiction"
+  
+ - title: "The Tempest"
+   author: "William Shakespeare"
+   type: Play
+   year: 1610
+   read: 2025-06
+   tags:
+    - "Fiction"
+  
+ - title: "Story of Your Life"
+   author: "Ted Chiang"
+   type: Short Story
+   year: 1998
+   read: 2023
+   tags:
+    - "Fiction"
+    - "Sci-Fi"
+    - "Linguistics"
+
+ - title: "The Tower of Babylon"
+   author: "Ted Chiang"
+   type: Short Story
+   year: 1990
+   read: 2023
+   tags:
+    - "Fiction"
+    - "Linguistics"
+
+ - title: "Nightfall"
+   author: "Isaac Asimov"
+   type: Short Story
+   year: 1941
+   read: 2023
+   tags:
+    - "Fiction"
+    - "Sci-Fi"
+
+ - title: "Cloud Cuckoo Land"
+   author: "Anthony Doerr"
+   type: Book
+   year: 2021
+   read: 2024
+   tags:
+    - "Fiction"
+  
+ - title: "I Have No Mouth, and I must Scream"
+   author: "Harlan Ellison"
+   type: Short Story
+   year: 1967
+   read: 2023
+   tags:
+    - "Fiction"
+    - "Sci-Fi"
+    - "AI"
+    - "Future"
+  
+ - title: "Harrison Bergeron"
+   author: "Kurt Vonnegut"
+   type: Short Story
+   year: 1961
+   read: 2022
+   tags:
+   - "Fiction"
+   - "Sci-Fi"
+  
+ - title: "Slaughterhouse-Five"
+   author: "Kurt Vonnegut"
+   type: Book
+   year: 1969
+   read: 2023
+   tags:
+   - "Fiction"
+   - "Sci-Fi"
+
+ - title: "The Last Question"
+   author: "Isaac Asimov"
+   type: Short Story
+   year: 1956
+   read: 2023
+   tags:
+    - "Fiction"
+    - "Sci-Fi"
+  
+ - title: "Profession"
+   author: "Isaac Asimov"
+   type: Short Story
+   year: 1957
+   read: 2024
+   tags:
+    - "Fiction"
+    - "Sci-Fi"
+  
+ - title: "There Will Come Soft Rains"
+   author: "Ray Bradbury"
+   type: Short Story
+   year: 1950
+   read: 2022
+   tags:
+    - "Fiction"
+    - "Sci-Fi"
+  
+ - title: "Antigone"
+   author: "Sophocles"
+   type: Play
+   year: 442BC
+   read: 2022
+   tags:
+    - "Fiction"
+    - "Greek"
+  
+ - title: "Medea"
+   author: "Euripides"
+   type: Play
+   year: 431BC
+   read: 2025-01
+   tags:
+    - "Fiction"
+    - "Greek"
+
+ - title: "A Raisin in the Sun"
+   author: "Lorraine Hansberry"
+   type: Play
+   year: 1959
+   read: 2026-01
+   tags:
+    - "Fiction"
+  
+ - title: "All Summer in a Day"
+   author: "Ray Bradbury"
+   type: Short Story
+   year: 1954
+   read: 2023
+   tags:
+    - "Fiction"
+    - "Sci-Fi"
+  
+ - title: "The Ones Who Walk Away from Omelas"
+   author: "Ursula K. Le Guin"
+   type: Short Story
+   year: 1973
+   read: 2026-11
+   tags:
+    - "Fiction"
+    - "Sci-Fi"
+  
+ - title: "Freedom and Resentment"
+   author: "P. F. Strawson"
+   type: Essay
+   year: 1962
+   read: 2025-12
+   tags:
+    - "Philosophy"
+  
+ - title: "king of boston -> king of the world?"
+   author: "Angie Fortuno"
+   type: Blog
+   year: 2025
+   read: 2025-06
+   url: https://mitadmissions.org/blogs/entry/king-of-boston-king-of-the-world/
+   tags:
+
+ - title: "Applying Sideways"
+   author: "Chris Peterson"
+   type: Blog
+   year: 2010
+   read: 2025-06
+   url: https://mitadmissions.org/blogs/entry/applying_sideways/
+   tags:
+
+ - title: "Meltdown"
+   author: "Lydia Krasilnikova"
+   type: Blog
+   year: 2014
+   read: 2025-06
+   url: https://mitadmissions.org/blogs/entry/meltdown/
+   tags:
+    - "Mental Health"
+  
+ - title: "I Want to Die but I Want to Eat Tteokbokki"
+   author: "Baek Sehee"
+   type: Book
+   year: 2022
+   read: 2026-11
+   tags:
+    - "Mental Health"
+  
+ - title: "Machines of Loving Grace"
+   author: "Dario Amodei"
+   type: Blog
+   year: 2024
+   url: https://darioamodei.com/essay/machines-of-loving-grace
+   read: 2026-12
+   tags:
+    - "AI"
+    - "Future"
+  
+ - title: "We Must Pace the Frontier"
+   author: "Dario Amodei"
+   type: Blog
+   year: 2026
+   url: https://darioamodei.com/post/we-must-pace-the-frontier
+   read: 2026-12
+   tags:
+    - "AI"
+    - "AI Safety"
+    - "Future"
+
+ - title: "We Must Pace the Frontier, Part 2"
+   author: "Dario Amodei"
+   type: Blog
+   year: 2026
+   url: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+   read: 2026-12
+   tags:
+    - "AI"
+    - "AI Safety"
+    - "Future"
+  
+ - title: "The Silent Consensus"
+   author: "Dean Ball"
+   type: Blog
+   year: 2026
+   url: https://openai.com/index/the-silent-consensus/
+   read: 2026-11
+   tags:
+    - "AI"
+    - "AI Safety"
+    - "Future"
+  
+ - title: "The Eternal Complement"
+   author: 
+    - "Hemanth Asirvatham"
+    - "Elliott Mokski"
+   type: Blog
+   year: 2026
+   url: https://openai.com/index/the-eternal-complement/
+   read: 2026-12
+   tags:
+    - "Economics"
+    - "AI"
+    - "Future"
+    - "Intelligence"
+
+ - title: "Shaping and Monitoring Models Through Their Internal Representations"
+   author:
+    - "Thomas Fel"
+    - "Matthew Kowal"
+    - "Matt Felszll"
+    - "Satchel Grant"
+    - "Andrew Lee"
+    - "Chris Earls"
+   type: Blog
+   year: 2026
+   url: https://www.goodfire.com/research/mechanistic-shaping
+   read: 2026-11
+   tags:
+    - AI
+    - AI Research
+    - AI Safety
+    - Interpretability
+
+ - title: "Neural Networks Are Already Clean"
+   author: "Nick Cammarata"
+   type: Blog
+   year: 2026
+   url: https://already-clean.goodfire.com/
+   read: 2026-11
+   tags:
+    - AI
+    - AI Research
+    - AI Safety
+    - Interpretability
+  
+ - title: "Some Memories of Early Anthropic"
+   author: "Ian Vendrov"
+   type: Blog
+   year: 2026
+   url: https://www.lesswrong.com/posts/9PiLfo6iQbbDWFHv7/some-memories-of-early-anthropic
+   read: 2026-11
+   tags:
+    - AI
+  
+ - title: "Anthropic is not living up to its ideals"
+   author: "Nate Soares"
+   type: Blog
+   year: 2026
+   url: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals
+   read: 2026-12
+   tags:
+    - AI
+
+ - title: "Greek Lessons"
+   author: "Han Kang"
+   type: Book
+   year: 2011
+   read: 2026-06
+   tags:
+    - "Fiction"
+    - "Linguistics"
+
+ - title: "Optimal Policies Tend to Seek Power"
+   author:
+    - "Alexander Matt Turner"
+    - "Logan Smith"
+    - "Rohin Shah"
+    - "Andrew Critch"
+    - "Prasad Tadepalli"
+   type: Paper
+   year: 2023
+   url: https://arxiv.org/abs/1912.01683
+   read: 2026-11
+   tags:
+    - "Power"
+    - "AI"
+    - "AI Safety"
+    - "arXiv"
+
+ - title: "Why Are There Still So Many Jobs? The History and Future of Workplace Automation"
+   author: "David H. Autor"
+   type: Paper
+   year: 2015
+   url: https://economics.mit.edu/sites/default/files/inline-files/Why%20Are%20there%20Still%20So%20Many%20Jobs_0.pdf
+   read: 2026-12
+   tags:
+    - "Economics"
+    - "Future"
+    - "History"
+    - "AI"
+    - "Intelligence"
+
+ - title: "Attention Is All You Need"
+   author:
+    - "Ashish Vaswani"
+    - "Noam Shazeer"
+    - "Niki Parmar"
+    - "Jakob Uszkoreit"
+    - "Llion Jones"
+    - "Aidan N. Gomez"
+    - "Lucasz Kaiser"
+    - "Illia Polosukhin"
+   type: Paper
+   year: 2017
+   url: https://arxiv.org/pdf/1706.03762
+   read: 2026-08
+   tags:
+    - "AI"
+    - "arXiv"
+    - "AI Research"
+  
+ - title: "Longformer: The Long-Document Transformer"
+   author:
+    - "Iz Beltagy"
+    - "Matthew E. Peters"
+    - "Arman Cohan"
+   type: Paper
+   year: 2020
+   url: https://arxiv.org/abs/2004.05150
+   read: 2026-11
+   tags:
+    - "AI"
+    - "arXiv"
+    - "AI Research"
+  
+ - title: "Climbing towards NLU: On Meaning, Form, and Understanding in the Age of Data"
+   author:
+    - "Emily M. Bender"
+    - "Alexander Koller"
+   type: Paper
+   year: 2020
+   url: https://aclanthology.org/2020.acl-main.463/
+   read: 2026-11
+   tags:
+    - "AI"
+    - "AI Research"
+    - "Philosophy"
+    - "Intelligence"
+  
+ - title: "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026"
+   author:
+    - "Tom Cummingham"
+    - "Nate Rush"
+    - "Parker Whitfill"
+    - "Hjalmar Wijk"
+   type: Blog
+   year: 2026
+   url: https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/#executive-summary
+   read: 2026-11
+   tags:
+    - "AI"
+    - "Future"
+
+ - title: "The Little Prince"
+   author: "Antoine de Saint-Exupery"
+   type: Book
+   year: 1943
+   read: 2026-04
+   tags:
+    - "Fiction"
+  
+ - title: "Dune"
+   author: "Frank Herbert"
+   type: Book
+   year: 1965
+   read: 2024-03
+   tags:
+    - "Fiction"
+    - "Sci-Fi"
+  
+ - title: "The Absolutely True Diary of a Part-Time Indian"
+   author: "Sherman Alexie"
+   type: Book
+   year: 2007
+   read: 2023
+   tags:
+    - "Fiction"
+  
+ - title: "On Liberty"
+   author: "John Stuart Mill"
+   type: Book
+   year: 1859
+   read: 2023-10
+   tags:
+    - "Philosophy"
+    - "Power"
+
 # Reads — the bookshelf rendered at /reads/
 #
-# One entry per thing read. Entries show on the page in the order written here,
-# so put the newest at the top. Only `title` is required.
+# One entry per thing read. The page shuffles them, so order here doesn't
+# matter. Only `title` is required.
 #
 #   - title: "Thinking, Fast and Slow"
-#     author: "Daniel Kahneman"
+#     author: "Daniel Kahneman"  # one name, or a list (4+ authors show as "First et al.")
 #     type: Book                 # Book, Essay, Paper, Article, Poem, ... (free text)
-#     year: 2011                 # year published
+#     year: 2011                 # year published; BC as -380 or "380 BC" (shown as written)
 #     read: 2026-11              # when you read it (any text, e.g. 2026-11 or "Summer 2025")
 #     url: https://example.com   # external link (good for essays and papers)
 #     tags:
@@ -27,5 +663,3 @@
 # The write-up lives at /reads/<slug>/ and takes its title, author and tags from
 # the entry here, so there is nothing to duplicate. The title on /reads/ links to
 # it once the file exists.
-
-[]

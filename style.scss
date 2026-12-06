@@ -266,6 +266,7 @@ ul.custom-post-list,
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
+  justify-content: center;
   margin-bottom: 2em;
 
   button {
@@ -350,6 +351,86 @@ ul.custom-post-list,
 }
 
 .read-empty { color: var(--text-secondary); }
+
+.reads-controls {
+  margin-bottom: 1.2em;
+
+  input, select {
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 4px 8px;
+    font: 0.85rem $serif;
+
+    &:focus { outline: none; border-color: var(--text-secondary); }
+    &.invalid { border-color: #c0504d; }
+  }
+}
+
+.reads-search {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 8px;
+  font-size: 0.95rem !important;
+  padding: 6px 10px !important;
+}
+
+.reads-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.reads-years {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--text-secondary);
+
+  input { width: 6.5em; }
+}
+
+#tag-buttons[hidden], #reads-tools[hidden] { display: none; }
+
+.reads-buttons {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.reads-btn,
+.reads-buttons .tag-clear {
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 3px 12px;
+  color: var(--text-secondary);
+  font: 0.8rem $serif;
+  cursor: pointer;
+
+  &:hover { color: var(--text); border-color: var(--text-secondary); }
+
+  &.active {
+    border-color: var(--text-secondary);
+    color: var(--text);
+  }
+
+  &[hidden] { display: none; }
+}
+
+.reads-buttons .tag-clear { border-style: dashed; }
+
+/* Lives inside the page <h1>, next to "Reads" */
+.reads-tools-toggle {
+  margin-left: 12px;
+  vertical-align: middle;
+  font-weight: normal;
+  letter-spacing: normal;
+}
 
 /* Project cards */
 

@@ -8,6 +8,12 @@
     items:     array of objects that each have a `tags` array
     render:    called with the matching items whenever the selection changes
     noun:      [singular, plural], e.g. ["post", "posts"]
+  Optional, for pages with more filters than tags (e.g. search on /reads/):
+    prefilter:   item => bool, applied before tags (counts respect it too)
+    extraActive: () => bool, true when any of those other filters is set
+    onClear:     called when Clear is pressed, to reset those filters
+    clearParent: element to put the Clear button in (default: container)
+  Returns { refresh }, to re-run the filter after another control changes.
 
   Selecting several tags shows only items that have ALL of them. Each chip's
   count shows how many of the current matches also carry that tag; chips that
@@ -17,6 +23,8 @@
 function TagFilter(opts) {
   const { container, status, items, render } = opts;
   const noun = opts.noun || ['item', 'items'];
+  const prefilter = opts.prefilter || (() => true);
+  const extraActive = opts.extraActive || (() => false);
   const selected = new Set();
 
   const totals = {};
@@ -37,9 +45,10 @@ function TagFilter(opts) {
   clearBtn.type = 'button';
   clearBtn.className = 'tag-clear';
   clearBtn.textContent = 'Clear';
-  container.appendChild(clearBtn);
+  (opts.clearParent || container).appendChild(clearBtn);
 
   function matches(it) {
+    if (!prefilter(it)) return false;
     for (const t of selected) if (!(it.tags || []).includes(t)) return false;
     return true;
   }
@@ -60,15 +69,18 @@ function TagFilter(opts) {
       btn.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
 
-    clearBtn.hidden = selected.size === 0;
+    const extra = extraActive();
+    clearBtn.hidden = selected.size === 0 && !extra;
 
     if (status) {
-      if (selected.size === 0) {
+      const word = shown.length === 1 ? noun[0] : noun[1];
+      const tagList = Array.from(selected).join(' + ');
+      if (selected.size === 0 && !extra) {
         status.textContent = '';
-      } else {
-        const word = shown.length === 1 ? noun[0] : noun[1];
-        const tagList = Array.from(selected).join(' + ');
+      } else if (!extra) {
         status.textContent = `${shown.length} ${word} tagged ${tagList}`;
+      } else {
+        status.textContent = `${shown.length} ${word} ${shown.length === 1 ? 'matches' : 'match'}` + (selected.size ? ` · tagged ${tagList}` : '');
       }
     }
 
@@ -83,15 +95,17 @@ function TagFilter(opts) {
     render(shown);
   }
 
+  clearBtn.addEventListener('click', () => {
+    selected.clear();
+    if (opts.onClear) opts.onClear();
+    update(true);
+  });
+
   container.addEventListener('click', e => {
     const btn = e.target.closest('button');
-    if (!btn || !container.contains(btn)) return;
-    if (btn === clearBtn) {
-      selected.clear();
-    } else {
-      const tag = btn.dataset.tag;
-      if (selected.has(tag)) selected.delete(tag); else selected.add(tag);
-    }
+    if (!btn || btn === clearBtn || !container.contains(btn)) return;
+    const tag = btn.dataset.tag;
+    if (selected.has(tag)) selected.delete(tag); else selected.add(tag);
     update(true);
   });
 
@@ -100,5 +114,7 @@ function TagFilter(opts) {
     if (totals[t]) selected.add(t);
   });
   update(false);
+
+  return { refresh: () => update(false), selected: selected };
 }
 </script>

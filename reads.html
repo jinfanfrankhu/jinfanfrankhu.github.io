@@ -1,0 +1,248 @@
+---
+layout: page
+title: Reads
+permalink: /reads/
+description: "Books, essays, and papers Jinfan Frank Hu has read, sorted by topic."
+---
+<div class="tag-hub reads">
+  {% assign reads = site.data.reads %}
+  {% if reads and reads.size > 0 %}
+
+  <button type="button" id="reads-tools-toggle" class="reads-btn reads-tools-toggle" aria-controls="reads-tools" aria-expanded="true">Hide search</button>
+
+  <div id="reads-tools">
+  <div class="reads-controls">
+    <input type="search" id="reads-search" class="reads-search" placeholder="Search titles and authors" aria-label="Search titles and authors" autocomplete="off">
+    <div class="reads-row">
+      <select id="reads-type" aria-label="Type">
+        <option value="">All types</option>
+      </select>
+      <span class="reads-years">
+        <input type="text" id="reads-from" placeholder="From year" aria-label="From year (e.g. 400 BC)" autocomplete="off">
+        <span aria-hidden="true">–</span>
+        <input type="text" id="reads-to" placeholder="To year" aria-label="To year (e.g. 1900)" autocomplete="off">
+      </span>
+      <select id="reads-sort" aria-label="Sort">
+        <option value="shuffle">Shuffled</option>
+        <option value="title">Title A–Z</option>
+        <option value="year-asc">Oldest first</option>
+        <option value="year-desc">Newest first</option>
+        <option value="read-desc">Recently read</option>
+      </select>
+      <span class="reads-buttons" id="reads-buttons">
+        <button type="button" id="reads-tags-toggle" class="reads-btn" aria-controls="tag-buttons" aria-expanded="false">See tags</button>
+        <button type="button" id="reads-shuffle" class="reads-btn">Shuffle</button>
+      </span>
+    </div>
+  </div>
+
+  <div id="tag-buttons" hidden></div>
+  </div>
+  <p id="tag-status" class="tag-status" aria-live="polite"></p>
+
+  <ul id="reads-list">
+    {% for item in reads %}
+      {% assign doc = nil %}
+      {% if item.notes %}{% assign doc = site.reads | where: "slug", item.notes | first %}{% endif %}
+      {% assign authors = item.author | join: "|" | split: "|" %}
+      {% assign has_author = false %}{% if authors.size > 0 %}{% assign has_author = true %}{% endif %}
+      <li class="read-item"
+          data-title="{{ item.title | escape }}"
+          data-authors="{{ authors | jsonify | escape }}"
+          data-type="{{ item.type | escape }}"
+          data-year="{{ item.year | jsonify | escape }}"
+          data-read="{{ item.read | escape }}"
+          data-tags="{{ item.tags | default: empty | jsonify | escape }}">
+        <div class="read-head">
+          {% if doc %}
+            <a class="read-title" href="{{ doc.url | relative_url }}">{{ item.title }}</a>
+          {% elsif item.url %}
+            <a class="read-title" href="{{ item.url }}" target="_blank" rel="noopener">{{ item.title }}</a>
+          {% else %}
+            <span class="read-title">{{ item.title }}</span>
+          {% endif %}
+          {% if item.type %}<span class="read-type">{{ item.type }}</span>{% endif %}
+        </div>
+        {% if has_author or item.year or item.read or doc %}
+        <span class="read-meta"{% if authors.size > 3 %} title="{{ authors | join: ', ' | escape }}"{% endif %}>
+          {%- if has_author -%}{% include read-authors.html author=item.author %}{%- endif -%}
+          {%- if item.year -%}{% if has_author %}, {% endif %}{% include read-year.html year=item.year %}{%- endif -%}
+          {%- if item.read -%}{% if has_author or item.year %} &middot; {% endif %}read {{ item.read }}{%- endif -%}
+          {%- if doc -%}{% if has_author or item.year or item.read %} &middot; {% endif %}<a href="{{ doc.url | relative_url }}">my notes</a>{% if item.url %} &middot; <a href="{{ item.url }}" target="_blank" rel="noopener">source</a>{% endif %}{%- endif -%}
+        </span>
+        {% endif %}
+        {% if item.note %}<p class="read-note">{{ item.note }}</p>{% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="read-empty">Nothing on the shelf yet.</p>
+  {% endif %}
+</div>
+
+{% include tag-filter.html %}
+
+<script>
+(function() {
+  const list = document.getElementById('reads-list');
+  if (!list) return;
+
+  // Lowercase and strip accents, so "garcia marquez" finds "García Márquez"
+  const fold = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+
+  // Years: numbers (negative = BC) or text like "380 BC", "c. 1200", "44 BCE"
+  function parseYear(raw) {
+    if (raw === null || raw === undefined || raw === '') return null;
+    if (typeof raw === 'number') return raw;
+    const s = String(raw).trim();
+    const m = s.match(/-?\d+/);
+    if (!m) return null;
+    let n = parseInt(m[0], 10);
+    if (n > 0 && /(?<![a-z])B\.?\s?C\.?(\s?E\.?)?(?![a-z])/i.test(s)) n = -n;
+    return n;
+  }
+
+  const parse = v => { try { return JSON.parse(v); } catch (e) { return null; } };
+
+  const items = Array.from(list.querySelectorAll('.read-item')).map((li, i) => {
+    const authors = parse(li.dataset.authors) || [];
+    return {
+      el: li,
+      index: i,
+      title: li.dataset.title || '',
+      type: li.dataset.type || '',
+      year: parseYear(parse(li.dataset.year)),
+      read: li.dataset.read || '',
+      tags: parse(li.dataset.tags) || [],
+      haystack: fold([li.dataset.title].concat(authors).join(' '))
+    };
+  });
+
+  const searchEl = document.getElementById('reads-search');
+  const typeEl = document.getElementById('reads-type');
+  const fromEl = document.getElementById('reads-from');
+  const toEl = document.getElementById('reads-to');
+  const sortEl = document.getElementById('reads-sort');
+  const shuffleBtn = document.getElementById('reads-shuffle');
+
+  // Type dropdown, built from the types in the data
+  const typeCounts = {};
+  items.forEach(it => { if (it.type) typeCounts[it.type] = (typeCounts[it.type] || 0) + 1; });
+  Object.keys(typeCounts).sort().forEach(t => {
+    const opt = document.createElement('option');
+    opt.value = t;
+    opt.textContent = `${t} (${typeCounts[t]})`;
+    typeEl.appendChild(opt);
+  });
+
+  // Current non-tag filters
+  let query = [], type = '', from = null, to = null;
+
+  function readControls() {
+    query = fold(searchEl.value).split(/\s+/).filter(Boolean);
+    type = typeEl.value;
+    from = parseYear(fromEl.value);
+    to = parseYear(toEl.value);
+    fromEl.classList.toggle('invalid', fromEl.value.trim() !== '' && from === null);
+    toEl.classList.toggle('invalid', toEl.value.trim() !== '' && to === null);
+  }
+
+  function prefilter(it) {
+    if (query.length && !query.every(w => it.haystack.includes(w))) return false;
+    if (type && it.type !== type) return false;
+    if (from !== null || to !== null) {
+      if (it.year === null) return false;
+      if (from !== null && it.year < from) return false;
+      if (to !== null && it.year > to) return false;
+    }
+    return true;
+  }
+
+  const extraActive = () => query.length > 0 || type !== '' || from !== null || to !== null;
+
+  // Ordering: reorder the items array, then the DOM to match
+  function shuffle() {
+    for (let i = items.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [items[i], items[j]] = [items[j], items[i]];
+    }
+  }
+
+  // Items missing the sort field go to the end
+  const missingLast = (a, b, cmp) => (a === null) - (b === null) || (a === null ? 0 : cmp());
+
+  function sortItems() {
+    const mode = sortEl.value;
+    if (mode === 'shuffle') shuffle();
+    else if (mode === 'title') items.sort((a, b) => a.title.localeCompare(b.title));
+    else if (mode === 'year-asc') items.sort((a, b) => missingLast(a.year, b.year, () => a.year - b.year));
+    else if (mode === 'year-desc') items.sort((a, b) => missingLast(a.year, b.year, () => b.year - a.year));
+    else if (mode === 'read-desc') items.sort((a, b) => missingLast(a.read || null, b.read || null, () => b.read.localeCompare(a.read)));
+    items.forEach(it => list.appendChild(it.el));
+  }
+
+  sortItems();
+  readControls(); // browsers may restore typed values on back/forward
+
+  const filter = TagFilter({
+    container: document.getElementById('tag-buttons'),
+    status: document.getElementById('tag-status'),
+    items: items,
+    noun: ['read', 'reads'],
+    clearParent: document.getElementById('reads-buttons'),
+    prefilter: prefilter,
+    extraActive: extraActive,
+    onClear: () => {
+      searchEl.value = typeEl.value = fromEl.value = toEl.value = '';
+      readControls();
+    },
+    render: shown => {
+      const visible = new Set(shown);
+      items.forEach(it => { it.el.hidden = !visible.has(it); });
+    }
+  });
+
+  function onFilterChange() { readControls(); filter.refresh(); }
+  searchEl.addEventListener('input', onFilterChange);
+  typeEl.addEventListener('change', onFilterChange);
+  fromEl.addEventListener('input', onFilterChange);
+  toEl.addEventListener('input', onFilterChange);
+
+  // Show/hide toggles. The choice is remembered per browser (best effort).
+  const store = {
+    get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} }
+  };
+
+  function toggler(btn, panel, key, labels, initialOpen) {
+    function set(open, save) {
+      panel.hidden = !open;
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? labels[1] : labels[0];
+      btn.classList.toggle('active', open);
+      if (save) store.set(key, open ? '1' : '0');
+    }
+    btn.addEventListener('click', () => set(panel.hidden, true));
+    set(initialOpen, false);
+  }
+
+  // Tags: closed by default, open if remembered or if the URL selects tags
+  toggler(document.getElementById('reads-tags-toggle'), document.getElementById('tag-buttons'),
+    'reads-tags-open', ['See tags', 'Hide tags'],
+    store.get('reads-tags-open') === '1' || filter.selected.size > 0);
+
+  // Whole search/sort panel: open by default; its button sits next to the page title
+  const toolsBtn = document.getElementById('reads-tools-toggle');
+  const title = document.querySelector('.post-header .post-title');
+  if (title) title.appendChild(toolsBtn);
+  toggler(toolsBtn, document.getElementById('reads-tools'),
+    'reads-tools-open', ['Show search', 'Hide search'],
+    store.get('reads-tools-open') !== '0');
+
+  sortEl.addEventListener('change', sortItems);
+  shuffleBtn.addEventListener('click', () => {
+    sortEl.value = 'shuffle';
+    sortItems();
+  });
+})();
+</script>
