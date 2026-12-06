@@ -8,9 +8,12 @@ description: "Books, essays, and papers Jinfan Frank Hu has read, sorted by topi
   {% assign reads = site.data.reads %}
   {% if reads and reads.size > 0 %}
 
-  <button type="button" id="reads-tools-toggle" class="reads-btn reads-tools-toggle" aria-controls="reads-tools" aria-expanded="true">Hide search</button>
+  <span class="reads-title-actions" id="reads-title-actions">
+    <button type="button" id="reads-shuffle" class="reads-btn">Shuffle</button>
+    <button type="button" id="reads-tools-toggle" class="reads-btn" aria-controls="reads-tools" aria-expanded="false">Show search</button>
+  </span>
 
-  <div id="reads-tools">
+  <div id="reads-tools" hidden>
   <div class="reads-controls">
     <input type="search" id="reads-search" class="reads-search" placeholder="Search titles and authors" aria-label="Search titles and authors" autocomplete="off">
     <div class="reads-row">
@@ -31,7 +34,6 @@ description: "Books, essays, and papers Jinfan Frank Hu has read, sorted by topi
       </select>
       <span class="reads-buttons" id="reads-buttons">
         <button type="button" id="reads-tags-toggle" class="reads-btn" aria-controls="tag-buttons" aria-expanded="false">See tags</button>
-        <button type="button" id="reads-shuffle" class="reads-btn">Shuffle</button>
       </span>
     </div>
   </div>
@@ -231,13 +233,17 @@ description: "Books, essays, and papers Jinfan Frank Hu has read, sorted by topi
     'reads-tags-open', ['See tags', 'Hide tags'],
     store.get('reads-tags-open') === '1' || filter.selected.size > 0);
 
-  // Whole search/sort panel: open by default; its button sits next to the page title
+  // Whole search/sort panel: closed by default (open if remembered, or if the
+  // URL selects tags). Its button and Shuffle sit at the right end of the page title.
   const toolsBtn = document.getElementById('reads-tools-toggle');
   const title = document.querySelector('.post-header .post-title');
-  if (title) title.appendChild(toolsBtn);
+  if (title) {
+    title.classList.add('reads-title');
+    title.appendChild(document.getElementById('reads-title-actions'));
+  }
   toggler(toolsBtn, document.getElementById('reads-tools'),
     'reads-tools-open', ['Show search', 'Hide search'],
-    store.get('reads-tools-open') !== '0');
+    store.get('reads-tools-open') === '1' || filter.selected.size > 0);
 
   sortEl.addEventListener('change', sortItems);
   shuffleBtn.addEventListener('click', () => {

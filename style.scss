@@ -424,10 +424,18 @@ ul.custom-post-list,
 
 .reads-buttons .tag-clear { border-style: dashed; }
 
-/* Lives inside the page <h1>, next to "Reads" */
-.reads-tools-toggle {
-  margin-left: 12px;
-  vertical-align: middle;
+/* Shuffle + Show search, moved into the page <h1> and pushed to the right */
+.post-title.reads-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.reads-title-actions {
+  display: inline-flex;
+  gap: 8px;
+  margin-left: auto;
   font-weight: normal;
   letter-spacing: normal;
 }
