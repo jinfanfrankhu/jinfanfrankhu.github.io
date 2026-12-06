@@ -12,7 +12,7 @@
     - "Future"
 
  - title: "Homo Deus"
-   author: "Yuval NOah Harari"
+   author: "Yuval Noah Harari"
    type: Book
    year: 2016
    read: 2026-11
@@ -37,6 +37,7 @@
    tags:
     - "Fiction"
     - "Novel"
+    - "Classics"
   
  - title: "East of Eden"
    author: "John Steinbeck"
@@ -46,6 +47,7 @@
    tags:
     - "Fiction"
     - "Novel"
+    - "Classics"
   
  - title: "Pachinko"
    author: "Min Jin Lee"
@@ -64,6 +66,7 @@
    tags:
     - "Fiction"
     - "Russian Literature"
+    - "Classics"
   
  - title: "The Death of Ivan Ilyich"
    author: "Leo Tolstoy"
@@ -73,6 +76,7 @@
    tags: 
     - "Fiction"
     - "Russian Literature"
+    - "Classics"
   
  - title: "Crime and Punishment"
    author: "Fyodor Dostoyevsky"
@@ -82,6 +86,7 @@
    tags:
     - "Fiction"
     - "Russian Literature"
+    - "Classics"
 
  - title: "Fates and Furies"
    author: "Lauren Groff"
@@ -98,6 +103,7 @@
    read: 2023-08
    tags:
     - "Fiction"
+    - "Classics"
   
  - title: "Making Amends: Atonement in Morality, Law and Politics"
    author: "Linda Radzik"
@@ -122,6 +128,7 @@
    read: 2026-01
    tags:
     - "Fiction"
+    - "Classics"
 
  - title: "Salvage the Bones"
    author: "Jesmyn Ward"
@@ -168,6 +175,7 @@
    read: 2025-02
    tags:
     - "Fiction"
+    - "Classics"
 
  - title: "The Wealth of Nations"
    author: "Adam Smith"
@@ -177,6 +185,7 @@
    tags:
     - "Economics"
     - "Power"
+    - "Classics"
 
  - title: "The Merchant of Venice"
    author: "William Shakespeare"
@@ -185,6 +194,7 @@
    read: 2026-05
    tags:
     - "Fiction"
+    - "Classics"
   
  - title: "Measure for Measure"
    author: "William Shakespeare"
@@ -193,6 +203,7 @@
    read: 2026-04
    tags:
     - "Fiction"
+    - "Classics"
 
  - title: "Macbeth"
    author: "William Shakespeare"
@@ -201,6 +212,7 @@
    read: 2023-12
    tags: 
     - "Fiction"
+    - "Classics"
   
  - title: "Othello"
    author: "William Shakespeare"
@@ -209,6 +221,7 @@
    read: 2026-06
    tags:
     - "Fiction"
+    - "Classics"
   
  - title: "The Tempest"
    author: "William Shakespeare"
@@ -217,6 +230,7 @@
    read: 2025-06
    tags:
     - "Fiction"
+    - "Classics"
   
  - title: "Story of Your Life"
    author: "Ted Chiang"
@@ -282,6 +296,7 @@
    tags:
    - "Fiction"
    - "Sci-Fi"
+   - "Classics"
 
  - title: "The Last Question"
    author: "Isaac Asimov"
@@ -318,6 +333,7 @@
    tags:
     - "Fiction"
     - "Greek"
+    - "Classics"
   
  - title: "Medea"
    author: "Euripides"
@@ -327,6 +343,7 @@
    tags:
     - "Fiction"
     - "Greek"
+    - "Classics"
 
  - title: "A Raisin in the Sun"
    author: "Lorraine Hansberry"
@@ -335,6 +352,7 @@
    read: 2026-01
    tags:
     - "Fiction"
+    - "Classics"
   
  - title: "All Summer in a Day"
    author: "Ray Bradbury"
@@ -607,6 +625,7 @@
    read: 2026-04
    tags:
     - "Fiction"
+    - "Classics"
   
  - title: "Dune"
    author: "Frank Herbert"
@@ -616,6 +635,7 @@
    tags:
     - "Fiction"
     - "Sci-Fi"
+    - "Classics"
   
  - title: "The Absolutely True Diary of a Part-Time Indian"
    author: "Sherman Alexie"
@@ -633,6 +653,7 @@
    tags:
     - "Philosophy"
     - "Power"
+    - "Classics"
 
 # Reads — the bookshelf rendered at /reads/
 #
