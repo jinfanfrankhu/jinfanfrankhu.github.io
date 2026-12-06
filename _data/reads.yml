@@ -10,6 +10,7 @@
     - "Intelligence"
     - "arXiv"
     - "Future"
+    - "Google"
 
  - title: "Homo Deus"
    author: "Yuval Noah Harari"
@@ -19,6 +20,8 @@
    tags:
     - "Future"
     - "History"
+    - "Religion"
+    - "Economics"
 
  - title: "Never Let Me Go"
    author: "Kazuo Ishiguro"
@@ -27,7 +30,7 @@
    read: 2024-12
    tags:
     - "Fiction"
-    - "Novel"
+    - "Dystopia"
   
  - title: "One Hundred Years of Solitude"
    author: "Gabriel Garcia Marquez"
@@ -36,8 +39,8 @@
    read: 2024-06
    tags:
     - "Fiction"
-    - "Novel"
     - "Classics"
+    - "Family"
   
  - title: "East of Eden"
    author: "John Steinbeck"
@@ -46,8 +49,9 @@
    read: 2026-07
    tags:
     - "Fiction"
-    - "Novel"
     - "Classics"
+    - "Family"
+    - "American"
   
  - title: "Pachinko"
    author: "Min Jin Lee"
@@ -56,7 +60,8 @@
    read: 2026-08
    tags:
     - "Fiction"
-    - "Novel"
+    - "Family"
+    - "American"
   
  - title: "Alyosha the Pot"
    author: "Leo Tolstoy"
@@ -65,7 +70,7 @@
    read: 2026-10
    tags:
     - "Fiction"
-    - "Russian Literature"
+    - "Russian"
     - "Classics"
   
  - title: "The Death of Ivan Ilyich"
@@ -75,7 +80,7 @@
    read: 2025-04
    tags: 
     - "Fiction"
-    - "Russian Literature"
+    - "Russian"
     - "Classics"
   
  - title: "Crime and Punishment"
@@ -85,8 +90,9 @@
    read: 2024-07
    tags:
     - "Fiction"
-    - "Russian Literature"
+    - "Russian"
     - "Classics"
+    - "Ethics"
 
  - title: "Fates and Furies"
    author: "Lauren Groff"
@@ -95,6 +101,7 @@
    read: 2025-10
    tags:
     - "Fiction"
+    - "American"
   
  - title: "Gone with the Wind"
    author: "Margaret Mitchell"
@@ -104,6 +111,7 @@
    tags:
     - "Fiction"
     - "Classics"
+    - "American"
   
  - title: "Making Amends: Atonement in Morality, Law and Politics"
    author: "Linda Radzik"
@@ -112,6 +120,7 @@
    read: 2026-02
    tags:
     - "Philosophy"
+    - "Ethics"
 
  - title: "Forgiveness, Resentment, and Hatred"
    author: "Jean Hampton"
@@ -120,6 +129,7 @@
    read: 2026-01
    tags:
     - "Philosophy"
+    - "Ethics"
 
  - title: "Their Eyes Were Watching God"
    author: "Zora Neale Hurston"
@@ -129,6 +139,7 @@
    tags:
     - "Fiction"
     - "Classics"
+    - "American"
 
  - title: "Salvage the Bones"
    author: "Jesmyn Ward"
@@ -137,6 +148,8 @@
    read: 2025-02
    tags:
     - "Fiction"
+    - "Family"
+    - "American"
   
  - title: "Plato's Key"
    author: 
@@ -167,6 +180,7 @@
     - "AI"
     - "Future"
     - "AI Safety"
+    - "AI Futures Project"
   
  - title: "Wide Sargasso Sea"
    author: "Jean Rhys"
@@ -195,6 +209,7 @@
    tags:
     - "Fiction"
     - "Classics"
+    - "Ethics"
   
  - title: "Measure for Measure"
    author: "William Shakespeare"
@@ -204,6 +219,7 @@
    tags:
     - "Fiction"
     - "Classics"
+    - "Ethics"
 
  - title: "Macbeth"
    author: "William Shakespeare"
@@ -213,6 +229,8 @@
    tags: 
     - "Fiction"
     - "Classics"
+    - "Tragedy"
+    - "Power"
   
  - title: "Othello"
    author: "William Shakespeare"
@@ -222,6 +240,7 @@
    tags:
     - "Fiction"
     - "Classics"
+    - "Tragedy"
   
  - title: "The Tempest"
    author: "William Shakespeare"
@@ -231,6 +250,7 @@
    tags:
     - "Fiction"
     - "Classics"
+    - "Power"
   
  - title: "Story of Your Life"
    author: "Ted Chiang"
@@ -241,6 +261,7 @@
     - "Fiction"
     - "Sci-Fi"
     - "Linguistics"
+    - "American"
 
  - title: "The Tower of Babylon"
    author: "Ted Chiang"
@@ -249,7 +270,7 @@
    read: 2023
    tags:
     - "Fiction"
-    - "Linguistics"
+    - "American"
 
  - title: "Nightfall"
    author: "Isaac Asimov"
@@ -259,6 +280,7 @@
    tags:
     - "Fiction"
     - "Sci-Fi"
+    - "American"
 
  - title: "Cloud Cuckoo Land"
    author: "Anthony Doerr"
@@ -267,6 +289,7 @@
    read: 2024
    tags:
     - "Fiction"
+    - "American"
   
  - title: "I Have No Mouth, and I must Scream"
    author: "Harlan Ellison"
@@ -278,6 +301,8 @@
     - "Sci-Fi"
     - "AI"
     - "Future"
+    - "American"
+    - "Dystopia"
   
  - title: "Harrison Bergeron"
    author: "Kurt Vonnegut"
@@ -285,8 +310,13 @@
    year: 1961
    read: 2022
    tags:
-   - "Fiction"
-   - "Sci-Fi"
+    - "Ethics"
+    - "Power"
+    - "American"
+    - "Future"
+    - "Fiction"
+    - "Sci-Fi"
+    - "Dystopia"
   
  - title: "Slaughterhouse-Five"
    author: "Kurt Vonnegut"
@@ -294,9 +324,10 @@
    year: 1969
    read: 2023
    tags:
-   - "Fiction"
-   - "Sci-Fi"
-   - "Classics"
+    - "American"
+    - "Fiction"
+    - "Sci-Fi"
+    - "Classics"
 
  - title: "The Last Question"
    author: "Isaac Asimov"
@@ -306,6 +337,9 @@
    tags:
     - "Fiction"
     - "Sci-Fi"
+    - "American"
+    - "AI"
+    - "Future"
   
  - title: "Profession"
    author: "Isaac Asimov"
@@ -315,6 +349,7 @@
    tags:
     - "Fiction"
     - "Sci-Fi"
+    - "American"
   
  - title: "There Will Come Soft Rains"
    author: "Ray Bradbury"
@@ -324,6 +359,7 @@
    tags:
     - "Fiction"
     - "Sci-Fi"
+    - "American"
   
  - title: "Antigone"
    author: "Sophocles"
@@ -334,6 +370,8 @@
     - "Fiction"
     - "Greek"
     - "Classics"
+    - "Tragedy"
+    - "Ethics"
   
  - title: "Medea"
    author: "Euripides"
@@ -344,6 +382,7 @@
     - "Fiction"
     - "Greek"
     - "Classics"
+    - "Tragedy"
 
  - title: "A Raisin in the Sun"
    author: "Lorraine Hansberry"
@@ -353,6 +392,8 @@
    tags:
     - "Fiction"
     - "Classics"
+    - "Family"
+    - "American"
   
  - title: "All Summer in a Day"
    author: "Ray Bradbury"
@@ -362,6 +403,7 @@
    tags:
     - "Fiction"
     - "Sci-Fi"
+    - "American"
   
  - title: "The Ones Who Walk Away from Omelas"
    author: "Ursula K. Le Guin"
@@ -371,6 +413,8 @@
    tags:
     - "Fiction"
     - "Sci-Fi"
+    - "Ethics"
+    - "American"
   
  - title: "Freedom and Resentment"
    author: "P. F. Strawson"
@@ -379,6 +423,7 @@
    read: 2025-12
    tags:
     - "Philosophy"
+    - "Ethics"
   
  - title: "king of boston -> king of the world?"
    author: "Angie Fortuno"
@@ -387,6 +432,7 @@
    read: 2025-06
    url: https://mitadmissions.org/blogs/entry/king-of-boston-king-of-the-world/
    tags:
+    - "MIT"
 
  - title: "Applying Sideways"
    author: "Chris Peterson"
@@ -395,6 +441,7 @@
    read: 2025-06
    url: https://mitadmissions.org/blogs/entry/applying_sideways/
    tags:
+    - "MIT"
 
  - title: "Meltdown"
    author: "Lydia Krasilnikova"
@@ -404,6 +451,7 @@
    url: https://mitadmissions.org/blogs/entry/meltdown/
    tags:
     - "Mental Health"
+    - "MIT"
   
  - title: "I Want to Die but I Want to Eat Tteokbokki"
    author: "Baek Sehee"
@@ -422,6 +470,7 @@
    tags:
     - "AI"
     - "Future"
+    - "Anthropic"
   
  - title: "We Must Pace the Frontier"
    author: "Dario Amodei"
@@ -433,6 +482,7 @@
     - "AI"
     - "AI Safety"
     - "Future"
+    - "Anthropic"
 
  - title: "We Must Pace the Frontier, Part 2"
    author: "Dario Amodei"
@@ -444,6 +494,7 @@
     - "AI"
     - "AI Safety"
     - "Future"
+    - "Anthropic"
   
  - title: "The Silent Consensus"
    author: "Dean Ball"
@@ -455,6 +506,7 @@
     - "AI"
     - "AI Safety"
     - "Future"
+    - "OpenAI"
   
  - title: "The Eternal Complement"
    author: 
@@ -469,6 +521,7 @@
     - "AI"
     - "Future"
     - "Intelligence"
+    - "OpenAI"
 
  - title: "Shaping and Monitoring Models Through Their Internal Representations"
    author:
@@ -483,10 +536,11 @@
    url: https://www.goodfire.com/research/mechanistic-shaping
    read: 2026-11
    tags:
-    - AI
-    - AI Research
-    - AI Safety
-    - Interpretability
+    - "AI"
+    - "AI Research"
+    - "AI Safety"
+    - "Interpretability"
+    - "Goodfire"
 
  - title: "Neural Networks Are Already Clean"
    author: "Nick Cammarata"
@@ -495,10 +549,11 @@
    url: https://already-clean.goodfire.com/
    read: 2026-11
    tags:
-    - AI
-    - AI Research
-    - AI Safety
-    - Interpretability
+    - "AI"
+    - "AI Research"
+    - "AI Safety"
+    - "Interpretability"
+    - "Goodfire"
   
  - title: "Some Memories of Early Anthropic"
    author: "Ian Vendrov"
@@ -507,7 +562,8 @@
    url: https://www.lesswrong.com/posts/9PiLfo6iQbbDWFHv7/some-memories-of-early-anthropic
    read: 2026-11
    tags:
-    - AI
+    - "AI"
+    - "LessWrong"
   
  - title: "Anthropic is not living up to its ideals"
    author: "Nate Soares"
@@ -516,7 +572,9 @@
    url: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals
    read: 2026-12
    tags:
-    - AI
+    - "AI"
+    - "LessWrong"
+    - "MIRI"
 
  - title: "Greek Lessons"
    author: "Han Kang"
@@ -543,6 +601,7 @@
     - "AI"
     - "AI Safety"
     - "arXiv"
+    - "NeurIPS"
 
  - title: "Why Are There Still So Many Jobs? The History and Future of Workplace Automation"
    author: "David H. Autor"
@@ -575,6 +634,8 @@
     - "AI"
     - "arXiv"
     - "AI Research"
+    - "Google"
+    - "NeurIPS"
   
  - title: "Longformer: The Long-Document Transformer"
    author:
@@ -603,6 +664,7 @@
     - "AI Research"
     - "Philosophy"
     - "Intelligence"
+    - "ACL"
   
  - title: "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026"
    author:
@@ -617,6 +679,7 @@
    tags:
     - "AI"
     - "Future"
+    - "METR"
 
  - title: "The Little Prince"
    author: "Antoine de Saint-Exupery"
@@ -636,6 +699,8 @@
     - "Fiction"
     - "Sci-Fi"
     - "Classics"
+    - "Power"
+    - "American"
   
  - title: "The Absolutely True Diary of a Part-Time Indian"
    author: "Sherman Alexie"
@@ -644,6 +709,7 @@
    read: 2023
    tags:
     - "Fiction"
+    - "American"
   
  - title: "On Liberty"
    author: "John Stuart Mill"
@@ -654,6 +720,97 @@
     - "Philosophy"
     - "Power"
     - "Classics"
+    - "Ethics"
+  
+ - title: "Estimating Worst-Case Frontier Risks of Open-Weight LLMs"
+   author:
+    - "Eric Wallace"
+    - "Olivia Watkins"
+    - "Miles Wang"
+    - "Kai Chen"
+    - "Chris Koch"
+   type: Paper
+   year: 2025
+   read: 2026-12
+   url: https://arxiv.org/pdf/2508.03153
+   tags:
+    - "AI"
+    - "AI Research"
+    - "AI Safety"
+    - "arXiv"
+    - "OpenAI"
+
+ - title: "On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes"
+   author: 
+    - "Rishabh Agarwal"
+    - "Nino Vieillard"
+    - "Yongchao Zhou"
+    - "Piotr Stanczyk"
+    - "Sabela Ramos"
+    - "Matthieu Geist"
+    - "Olivier Bachem"
+   type: Paper
+   year: 2024
+   read: 2026-12
+   url: https://arxiv.org/pdf/2306.13649
+   tags:
+    - "AI"
+    - "AI Research"
+    - "arXiv"
+    - "ICLR"
+    - "Google"
+  
+ - title: "LookAheadOPD: Progress-Guided On-Policy Distillation for Agentic Tasks"
+   author:
+    - "Haojun Shi"
+    - "Arman Cohan"
+   type: Paper
+   year: 2026
+   read: 2026-12
+   url: https://arxiv.org/pdf/2611.38242
+   tags:
+    - "AI"
+    - "AI Research"
+    - "arXiv"
+
+ - title: "1984"
+   author: "George Orwell"
+   type: Book
+   year: 1949
+   read: 2023
+   tags:
+    - "Fiction"
+    - "Sci-Fi"
+    - "Classics"
+    - "Dystopia"
+    - "Power"
+    - "Linguistics"
+
+ - title: "Fahrenheit 451"
+   author: "Ray Bradbury"
+   type: Book
+   year: 1953
+   read: 2023
+   tags:
+    - "Fiction"
+    - "Sci-Fi"
+    - "Classics"
+    - "Dystopia"
+    - "Power"
+    - "American"
+
+ - title: "Brave New World"
+   author: "Aldous Huxley"
+   type: Book
+   year: 1932
+   read: 2023
+   tags:
+    - "Fiction"
+    - "Sci-Fi"
+    - "Classics"
+    - "Dystopia"
+    - "Power"
+    - "Future"
 
 # Reads — the bookshelf rendered at /reads/
 #
