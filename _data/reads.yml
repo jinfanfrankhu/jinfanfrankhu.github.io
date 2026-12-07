@@ -962,7 +962,20 @@
    tags:
     - AI
     - AI Research
+    - arXiv
     - Google
+
+ - title: Scaling Data-Constrained Language Models
+   author: Niklas Muennighoff
+   type: Paper
+   year: 2023
+   read: 2026-12
+   url: https://arxiv.org/pdf/2305.16264
+   tags:
+    - AI
+    - AI Research
+    - arXiv
+    - Hugging Face
    
 
 
