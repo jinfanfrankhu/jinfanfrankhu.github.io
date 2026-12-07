@@ -875,6 +875,19 @@
     - AI
     - AI Research
 
+ - title: "\"I am an AI Safety Researcher\""
+   author: "Ashe Vasquez Nunez"
+   type: Blog
+   year: 2026
+   read: 2026-12
+   url: https://www.lesswrong.com/posts/HekpnSkrt89tMm3Dc/i-am-an-ai-safety-researcher
+   tags:
+    - AI
+    - AI Safety
+    - LessWrong
+    - Interpretability
+
+
 # Reads — the bookshelf rendered at /reads/
 #
 # One entry per thing read. The page shuffles them, so order here doesn't
