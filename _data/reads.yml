@@ -925,6 +925,49 @@
    tags:
     - AI
 
+ - title: The Gentle Singularity
+   author: Sam Altman
+   type: Blog
+   year: 2025
+   read: 2026-12
+   url: https://blog.samaltman.com/the-gentle-singularity
+   tags:
+    - AI
+    - AI Safety
+    - Future
+    - OpenAI
+
+ - title: Three Observations
+   author: Sam Altman
+   type: Blog
+   year: 2025
+   read: 2026-12
+   url: https://blog.samaltman.com/three-observations
+   tags:
+    - AI
+    - AI Safety
+    - Future
+    - OpenAI
+
+ - title: Training Compute-Optimal Large Language Models (Chinchilla)
+   author: 
+    - Jordan Hoffman
+    - Sebastian Borgeaud
+    - Arthur Mensch
+    - Laurent Sifre
+   type: Paper
+   year: 2022
+   read: 2026-12
+   url: https://arxiv.org/pdf/2203.15556
+   tags:
+    - AI
+    - AI Research
+    - Google
+   
+
+
+
+
 
 # Reads — the bookshelf rendered at /reads/
 #
