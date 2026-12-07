@@ -887,6 +887,44 @@
     - LessWrong
     - Interpretability
 
+ - title: "Why I'm leaving OpenAI to build telepathy"
+   author: Naomi Bashkansky
+   type: Blog
+   year: 2026
+   read: 2026-12
+   url: https://naomibashkansky.com/blog/telepathy/
+   tags:
+    - AI
+    - Future
+
+ - title: "I really dislike Naomi Bashkansky’s blog post “Why I’m leaving OpenAI to build telepathy.” It made me feel very uncomfortable."
+   author: Andrew Wu
+   type: Blog
+   year: 2026
+   read: 2026-12
+   url: https://andrewwu.substack.com/p/i-really-dislike-naomi-bashkanskys
+   tags:
+    - AI
+    - Future
+    - Philosophy
+    - Ethics
+
+ - title: "Why the \"Ling Ling 40 Hours\" Meme is Racist"
+   author: Andrew Wu
+   type: Blog
+   year: 2021
+   read: 2026-12
+   url: https://andrewwu.substack.com/p/why-the-ling-ling-40-hours-meme-is
+   
+ - title: "I don't care (anymore) if your writing got a Pangram false positive"
+   author: Andrew Wu
+   type: Blog
+   year: 2026
+   read: 2026-12
+   url: https://andrewwu.substack.com/p/i-dont-care-anymore-if-your-writing?open=false
+   tags:
+    - AI
+
 
 # Reads — the bookshelf rendered at /reads/
 #
