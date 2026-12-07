@@ -865,6 +865,16 @@
     - Ethics
     - Philosophy
 
+ - title: "Make Me a Million-Bench"
+   author: "Andon Labs"
+   type: Blog
+   year: 2026
+   read: 2026-12
+   url: https://andonlabs.com/evals/mmm-bench
+   tags:
+    - AI
+    - AI Research
+
 # Reads — the bookshelf rendered at /reads/
 #
 # One entry per thing read. The page shuffles them, so order here doesn't
