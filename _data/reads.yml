@@ -983,13 +983,32 @@
    read: 2026-12
    year: 2026
    url: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
+   tags:
     - AI
     - AI Safety
     - Anthropic
-   
 
-
-
+ - title: Interpretability team priorities update:
+   author: Jack Lindsey
+   type: Blog
+   read: 2026-12
+   year: 2026
+   url: https://transformer-circuits.pub/2026/priorities-update/index.html
+   tags:
+    - AI
+    - AI Safety
+    - Interpretability
+    - Anthropic
+  
+ - title: (Almost) Every Common Argument Against AI Risk is Bad
+   author: Linch Zhang
+   type: Blog
+   read: 2026-12
+   year: 2026
+   url: https://linch.substack.com/p/ai-risk-faq
+   tags: 
+    - AI
+    - AI Safety
 
 
 # Reads — the bookshelf rendered at /reads/
