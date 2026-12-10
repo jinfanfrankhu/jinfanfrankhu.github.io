@@ -10,7 +10,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>{% if page.url == '/' %}Jinfan Frank Hu | Computational Linguistics & AI Student{% elsif page_title %}{{ page_title }} – {{ site.name }}{% else %}{{ site.name }}{% endif %}</title>
+  <title>{% if page.url == '/' %}Jinfan Frank Hu | Computational Linguistics & AI Student{% elsif page_title %}{{ page_title }} | {{ site.name }}{% else %}{{ site.name }}{% endif %}</title>
   <meta name="description" content="{{ page.description | default: site.seo_description }}">
   <meta name="author" content="Jinfan Frank Hu">
   <meta name="keywords" content="{% if page_tags %}{{ page_tags | join: ', ' }}, {% endif %}Jinfan Frank Hu, Yale University, Phillips Academy Andover, computational linguistics, AI research, NLP{% if page.layout == 'project' %}, programming projects{% endif %}">
