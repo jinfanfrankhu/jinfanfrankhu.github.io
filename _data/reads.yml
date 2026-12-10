@@ -742,6 +742,7 @@
     - "AI Safety"
     - "arXiv"
     - "OpenAI"
+    - "Post-training"
 
  - title: "On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes"
    author: 
@@ -762,6 +763,7 @@
     - "arXiv"
     - "ICLR"
     - "Google"
+    - "Post-training"
   
  - title: "LookAheadOPD: Progress-Guided On-Policy Distillation for Agentic Tasks"
    author:
@@ -775,6 +777,7 @@
     - "AI"
     - "AI Research"
     - "arXiv"
+    - "Post-training"
 
  - title: "1984"
    author: "George Orwell"
@@ -964,6 +967,7 @@
     - AI Research
     - arXiv
     - Google
+    - Pretraining
 
  - title: Scaling Data-Constrained Language Models
    author: Niklas Muennighoff
@@ -976,6 +980,7 @@
     - AI Research
     - arXiv
     - Hugging Face
+    - Pretraining
 
  - title: Measuring model capabilities for pacing the frontier
    author: Jared Kaplan
@@ -1006,9 +1011,86 @@
    read: 2026-12
    year: 2026
    url: https://linch.substack.com/p/ai-risk-faq
-   tags: 
+   tags:
     - AI
     - AI Safety
+
+ - title: "Neural Thickets: Diverse Task Experts Are Dense Around Pretrained Weights"
+   author:
+    - Yulu Gan
+    - Phillip Isola
+   type: Paper
+   year: 2026
+   read: 2026-12
+   url: https://arxiv.org/abs/2603.12228
+   tags:
+    - AI
+    - AI Research
+    - arXiv
+    - ICML
+    - Pretraining
+    - Post-training
+
+ - title: Learning to Reason in 13 Parameters
+   author:
+    - John X. Morris
+    - Niloofar Mireshghallah
+    - Mark Ibrahim
+    - Saeed Mahloujifar
+   type: Paper
+   year: 2026
+   read: 2026-12
+   url: https://arxiv.org/abs/2602.04118
+   tags:
+    - AI
+    - AI Research
+    - arXiv
+    - Post-training
+
+ - title: "Alignment Pretraining: AI Discourse Causes Self-Fulfilling (Mis)alignment"
+   author:
+    - Cameron Tice
+    - Puria Radmard
+    - Kyle O'Brien
+   type: Paper
+   year: 2026
+   read: 2026-12
+   url: https://arxiv.org/abs/2601.10160
+   tags:
+    - AI
+    - AI Research
+    - AI Safety
+    - arXiv
+    - Pretraining
+
+ - title: Models probably should not know so much about how we train and evaluate them
+   author: Cameron Tice
+   type: Blog
+   year: 2026
+   read: 2026-12
+   url: https://www.lesswrong.com/posts/5dJ2Bu9hZDQXxvADR/models-probably-should-not-know-so-much-about-how-we-train
+   tags:
+    - AI
+    - AI Safety
+    - LessWrong
+    - Pretraining
+
+ - title: Noise Injection Reveals Hidden Capabilities of Sandbagging Language Models
+   author:
+    - Cameron Tice
+    - Philipp Alexander Kreer
+    - Fabien Roger
+    - Teun van der Weij
+   type: Paper
+   year: 2025
+   read: 2026-12
+   url: https://arxiv.org/abs/2412.01784
+   tags:
+    - AI
+    - AI Research
+    - AI Safety
+    - arXiv
+    - NeurIPS
 
 
 # Reads — the bookshelf rendered at /reads/
