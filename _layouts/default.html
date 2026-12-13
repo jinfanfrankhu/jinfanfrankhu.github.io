@@ -25,7 +25,11 @@
 
     <div class="container">
       <footer class="footer">
-        {% include svg-icons.html %}
+        <nav class="footer-links" aria-label="Elsewhere">
+          {% if site.footer-links.github %}<a href="https://github.com/{{ site.footer-links.github }}" rel="me">GitHub</a>{% endif %}
+          {% if site.footer-links.linkedin %}<a href="https://www.linkedin.com/in/{{ site.footer-links.linkedin }}" rel="me">LinkedIn</a>{% endif %}
+          {% if site.footer-links.twitter %}<a href="https://x.com/{{ site.footer-links.twitter }}" rel="me">X</a>{% endif %}
+        </nav>
       </footer>
     </div>
 
