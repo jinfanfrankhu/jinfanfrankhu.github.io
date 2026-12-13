@@ -136,6 +136,7 @@
     - "American"
     - "Family"
     - "Tragedy"
+    - "Culture"
 
  - title: "Zap Your Brain into the Zone: Fast Track to Pure Focus"
    author: "Sally Adee"
@@ -202,6 +203,7 @@
     - "Fiction"
     - "Classics"
     - "Family"
+    - "Culture"
   
  - title: "East of Eden"
    author: "John Steinbeck"
@@ -223,6 +225,7 @@
     - "Fiction"
     - "Family"
     - "American"
+    - "Culture"
   
  - title: "Alyosha the Pot"
    author: "Leo Tolstoy"
@@ -351,6 +354,7 @@
    tags:
     - "Fiction"
     - "Classics"
+    - "Culture"
 
  - title: "The Wealth of Nations"
    author: "Adam Smith"
@@ -371,6 +375,7 @@
     - "Fiction"
     - "Classics"
     - "Ethics"
+    - "Culture"
   
  - title: "Measure for Measure"
    author: "William Shakespeare"
@@ -412,6 +417,7 @@
     - "Fiction"
     - "Classics"
     - "Power"
+    - "Culture"
   
  - title: "Story of Your Life"
    author: "Ted Chiang"
@@ -555,6 +561,7 @@
     - "Classics"
     - "Family"
     - "American"
+    - "Culture"
   
  - title: "All Summer in a Day"
    author: "Ray Bradbury"
@@ -874,6 +881,7 @@
    tags:
     - "Fiction"
     - "American"
+    - "Culture"
   
  - title: "On Liberty"
    author: "John Stuart Mill"
@@ -1079,6 +1087,8 @@
    year: 2021
    read: 2026-12
    url: https://andrewwu.substack.com/p/why-the-ling-ling-40-hours-meme-is
+   tags:
+    - "Culture"
    
  - title: "I don't care (anymore) if your writing got a Pangram false positive"
    author: Andrew Wu
