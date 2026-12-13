@@ -23,3 +23,5 @@ redirect_from:
     {% endif %}
   {% endfor %}
 </div>
+
+{% include subscribe-form.html %}

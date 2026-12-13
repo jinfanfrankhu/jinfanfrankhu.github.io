@@ -15,7 +15,10 @@ avatar: /images/MittensYawning.png
 # Flags below are optional
 #
 
-# Includes an icon in the footer for each username you enter
+# Newsletter (Kit): form ID for the signup form. Leave blank to hide the form.
+kit_form_id: "10328651"
+
+# Footer text links (GitHub, LinkedIn, X) are built from these usernames
 footer-links:
   dribbble:
   email:

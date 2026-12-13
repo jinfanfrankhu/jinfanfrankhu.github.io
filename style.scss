@@ -203,6 +203,50 @@ nav {
   .footer-links { justify-content: center; }
 }
 
+/* Newsletter signup */
+
+.subscribe {
+  margin: 3em 0 2em;
+  padding: 1.5em 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+
+  p { margin: 0 0 0.75em; color: var(--text-secondary); font-size: 0.95rem; }
+}
+
+.subscribe-plain { margin-top: 1em; padding: 0; border: 0; }
+
+.subscribe-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  input {
+    flex: 1 1 220px;
+    min-width: 0;
+    padding: 8px 10px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    background: var(--bg);
+    color: var(--text);
+    font: inherit;
+  }
+
+  button {
+    padding: 8px 16px;
+    border: 1px solid var(--text-secondary);
+    border-radius: 4px;
+    background: none;
+    color: var(--text);
+    font: inherit;
+    cursor: pointer;
+
+    &:hover { border-color: var(--text); background: var(--text); color: var(--bg); }
+  }
+}
+
+.subscribe-thanks { color: var(--text); font-weight: 600; }
+
 /* Posts, pages, projects */
 
 .post-header { margin-bottom: 2em; }
