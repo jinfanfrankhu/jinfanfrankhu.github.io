@@ -3,7 +3,7 @@ layout: post
 title: "Realigning Myself"
 date: 2026-11-30
 permalink: /posts/realignment
-description: "Frank Hu on how arriving at Yale and discovering AI alignment exposed the misspecified reward function behind his high school years, and what he is optimizing for now."
+description: "Coming to Yale and finding AI alignment showed me the misspecified reward function I followed through high school. Here's what I'm optimizing for now."
 tags:
  - "Yale"
  - "Academic"

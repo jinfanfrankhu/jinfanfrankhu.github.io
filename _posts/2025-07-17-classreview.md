@@ -3,7 +3,7 @@ layout: post
 title: "Reviews of Every Class I Took at Andover and Rye Country Day"
 date: 2025-07-17
 permalink: /posts/class-review
-description: "Jinfan Frank Hu talks about every class he took at Andover and Rye Country Day School."
+description: "One-line reviews of every class I took at Rye Country Day and Andover, from Greek plays to Organic Chemistry."
 tags:
   - "Academic"
   - "Andover"

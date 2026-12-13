@@ -3,7 +3,7 @@ layout: post
 title: "Ten Things About Me Right Now"
 date: 2026-04-15
 permalink: /posts/tenthings
-description: "A slice-of-life list of ten things on a busy April day — cycling races, Blue Key, art class, and thoughts on time and consistency."
+description: "Ten things about me on a busy April day, typed on my phone on the way to my first cycling race of the season."
 tags:
  - "Little Things"
  - "Andover"

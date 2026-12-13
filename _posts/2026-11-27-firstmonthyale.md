@@ -3,7 +3,7 @@ layout: post
 title: "Thirty Things I've Learned in Thirty Days at Yale"
 date: 2026-11-27
 permalink: /posts/thirty-things
-description: "Thirty Things Frank Hu has learned in his first thirty days at Yale."
+description: "Thirty things I learned in my first thirty days at Yale, from the fastest walk to Marsh Hall to where to find free ice cream."
 tags:
  - "Little Things"
  - "Yale"

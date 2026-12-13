@@ -3,7 +3,7 @@ layout: post
 title: "An Oral History of 1950s China, The Cultural Revolution, and Life Beyond"
 date: 2025-07-20
 permalink: /posts/oral-history
-description: "This translation of these recordings reflect Jinfan Frank Hu's grandparents' upbringings in Chongqing and Wuhan, and life after."
+description: "I recorded and translated my grandparents' stories of growing up in Chongqing and Wuhan, through 1950s China, the Cultural Revolution, and the life they built after."
 tags:
   - "Academic"
   - "Deep Dives"

@@ -4,7 +4,7 @@ title: "Day 8: It Ends When I Decide"
 date: 2025-07-02
 permalink: /posts/when-does-it-end
 redirect-from: /posts/whendoesitend
-description: "A deep dive on what it means to live, to die, and to create. Jinfan Frank Hu talks about his childhood, his family, and his desire to keep living."
+description: "On living, dying, and creating: my childhood, my family, and why I want to keep going."
 tags:
   - "Deep Dives"
   - "Family"

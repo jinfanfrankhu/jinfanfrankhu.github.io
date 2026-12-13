@@ -4,7 +4,7 @@ title: "Day 1: Video Games and Scarcity Mindset"
 date: 2025-06-21
 permalink: /posts/video-games
 redirect_from: /posts/videogames
-description: Jinfan Frank Hu talks about Scarcity Mindset and why he's so bad at video games.
+description: "Why I'm terrible at video games, and how it traces back to a scarcity mindset I'm still unlearning."
 tags:
   - "Deep Dives"
   - "Family"

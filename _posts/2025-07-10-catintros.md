@@ -3,7 +3,7 @@ layout: post
 title: "My Cats Have Yet To Be Introduced"
 date: 2025-07-10
 permalink: /posts/cat-intros
-description: "Jinfan Frank Hu has two cats, Mittens and Coco. One is a tuxedo, the other is snow-white. They are absurdly cute."
+description: "Meet my cats: Mittens, an 18-pound tuxedo gentleman who's all bark, and Coco, a snow-white queen who's all bite."
 tags:
   - "Little Things"
   - "Family"

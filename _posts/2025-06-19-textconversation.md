@@ -4,7 +4,7 @@ title: "3 Hours of Sleep: The Humble Text Message Conversation"
 date: 2025-06-19
 permalink: /posts/text-conversation
 redirect_from: /posts/textconversation
-description: Jinfan Frank Hu reflects on texting and calling as communication methods. Texting may have it's merits too!
+description: "Why texting feels more intimate to me than calling, after a text conversation that kept me up until 7am."
 tags:
   - "Little Things"
   - "Friends"

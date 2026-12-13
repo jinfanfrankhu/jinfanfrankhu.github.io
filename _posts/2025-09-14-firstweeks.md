@@ -3,7 +3,7 @@ layout: post
 title: "First Weeks of Andover"
 date: 2025-09-14
 permalink: /posts/first-week
-description: "A reflection on Jinfan Frank Hu's freshman, sophomore, junior, and senior years, as described as his first few weeks of school"
+description: "Now a senior at Andover, I look back at the first weeks of each year here, and what each one turned out to say about the year to come."
 tags:
  - "Andover"
  - "Academic"

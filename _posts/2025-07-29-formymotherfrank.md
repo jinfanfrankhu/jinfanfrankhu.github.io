@@ -3,7 +3,7 @@ layout: post
 title: "For My Mother: Frank"
 date: 2025-07-29
 permalink: /posts/for-my-mother-frank
-description: "A poem for Frank Hu's mother relating to his cats"
+description: "A poem for my mom about our cats, and maybe about me too. The idea was my sister Nevaeh's."
 tags:
   - "Little Things"
   - "Family"
