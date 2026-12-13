@@ -15,6 +15,14 @@ permalink: /feeds/projects.xml
     <atom:link href="{{ page.url | absolute_url }}" rel="self" type="application/rss+xml" />
     <description>New projects by {{ site.name | xml_escape }}.</description>
     <language>en</language>
+    <!-- TEMPORARY Kit test item (2026-12-13): remove once Kit drafts it. Backdated on purpose. -->
+    <item>
+      <title>Test project (please ignore)</title>
+      <link>{{ '/projects/' | absolute_url }}</link>
+      <guid isPermaLink="false">kit-test-2026-12-13</guid>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <description>A test item to check that new projects reach Kit. If you are reading this in an email, it worked.</description>
+    </item>
     {% for p in projects %}
     <item>
       <title>{{ p.title | xml_escape }}</title>
