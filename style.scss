@@ -564,3 +564,33 @@ ul.custom-post-list,
 
 @import "highlights";
 @import "svg-icons";
+
+/* Newsletter drafts page (/newsletter/, private helper) */
+
+.email-draft {
+  margin: 2.5em 0;
+
+  h2 { margin-bottom: 0.3em; }
+}
+
+.email-subject { margin: 0 0 0.6em; color: var(--text-secondary); }
+
+.copy-email {
+  padding: 6px 14px;
+  border: 1px solid var(--text-secondary);
+  border-radius: 4px;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+
+  &:hover { border-color: var(--text); }
+}
+
+.email-body {
+  margin-top: 1em;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: #ffffff; /* emails are read on white; keeps the inline colors legible in dark mode */
+}
