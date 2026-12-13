@@ -1,3 +1,142 @@
+ - title: "Research note: How do AI agents behave when facing human and AI adversaries?"
+   author:
+    - "Rowan Huang"
+    - "Manish Shetty"
+   type: Blog
+   year: 2026
+   read: 2026-12
+   url: https://metr.substack.com/p/2026-12-11-agents-vs-adversaries
+   tags:
+    - "AI"
+    - "AI Safety"
+    - "AI Research"
+    - "METR"
+
+ - title: "Alignment: Fake It Until You Make It"
+   author: "Zvi Mowshowitz"
+   type: Blog
+   year: 2026
+   read: 2026-12
+   url: https://thezvi.substack.com/p/alignment-fake-it-until-you-make
+   tags:
+    - "AI"
+    - "AI Safety"
+    - "Pretraining"
+    - "Anthropic"
+
+ - title: "Pretraining Data Can Play a Large Role in Misalignment"
+   author:
+    - "Jacob Goldman-Wetzler"
+    - "Eric Easley"
+    - "Wes Gurnee"
+    - "Arthur Conmy"
+    - "Nina Panickssery"
+   type: Blog
+   year: 2026
+   read: 2026-12
+   url: https://alignment.anthropic.com/2026/pretraining-misalignment/
+   tags:
+    - "AI"
+    - "AI Safety"
+    - "AI Research"
+    - "Pretraining"
+    - "Anthropic"
+
+ - title: "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training"
+   author:
+    - "Evan Hubinger"
+    - "Carson Denison"
+    - "Jesse Mu"
+    - "Samuel R. Bowman"
+    - "Ethan Perez"
+   type: Paper
+   year: 2024
+   read: 2026-12
+   url: https://arxiv.org/abs/2401.05566
+   tags:
+    - "AI"
+    - "AI Safety"
+    - "AI Research"
+    - "Post-training"
+    - "Anthropic"
+    - "arXiv"
+
+ - title: "Asian postpartum practices"
+   author: "Nina Panickssery"
+   type: Blog
+   year: 2026
+   read: 2026-12
+   url: https://blog.ninapanickssery.com/p/asian-postpartum-practices
+   tags:
+    - "Family"
+    - "Culture"
+
+ - title: "London -> SF"
+   author: "Nina Panickssery"
+   type: Blog
+   year: 2025
+   read: 2026-12
+   url: https://blog.ninapanickssery.com/p/london-sf
+   tags:
+    - "Culture"
+    - "American"
+
+ - title: "Baby"
+   author: "Nina Panickssery"
+   type: Blog
+   year: 2025
+   read: 2026-12
+   url: https://blog.ninapanickssery.com/p/baby
+   tags:
+    - "Family"
+
+ - title: "Angels and AI"
+   author: "Iris Chen"
+   type: Blog
+   year: 2026
+   read: 2026-12
+   url: https://www.chinatalk.media/p/angels-and-ai
+   tags:
+    - "AI"
+    - "Religion"
+    - "Philosophy"
+    - "Culture"
+
+ - title: "Rationality, Book I: Map and Territory"
+   author: "Eliezer Yudkowsky"
+   type: Book
+   year: 2015
+   read: 2026-12
+   url: https://www.readthesequences.com/Book-I-Map-And-Territory
+   tags:
+    - "Philosophy"
+    - "Epistemology"
+    - "Intelligence"
+    - "LessWrong"
+    - "MIRI"
+
+ - title: "Famine, Affluence, and Morality"
+   author: "Peter Singer"
+   type: Essay
+   year: 1972
+   read: 2026-12
+   tags:
+    - "Philosophy"
+    - "Ethics"
+    - "Economics"
+    - "Effective Altruism"
+
+ - title: "The Paper Menagerie"
+   author: "Ken Liu"
+   type: Short Story
+   year: 2011
+   read: 2026-12
+   tags:
+    - "Fiction"
+    - "American"
+    - "Family"
+    - "Tragedy"
+
  - title: "Zap Your Brain into the Zone: Fast Track to Pure Focus"
    author: "Sally Adee"
    type: Blog
