@@ -26,6 +26,8 @@ _posts/2026-08-08-loneliness.md
 .claude/
 CLAUDE.md
 
+.superpowers/*
+
 # Secrets / environment
 .env
 .env.*
