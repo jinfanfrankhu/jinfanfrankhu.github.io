@@ -1,3 +1,281 @@
+ - title: "The Humanities as a Compass in a Post-Truth World"
+   author: "Maria Papadouris"
+   type: Blog
+   year: 2026
+   read: 2026-12
+   url: https://daily.jstor.org/the-humanities-as-a-compass-in-a-post-truth-world/
+   tags:
+    - "Philosophy"
+    - "Epistemology"
+    - "Education"
+
+ - title: "The Founding and Manifesto of Futurism"
+   author: "F. T. Marinetti"
+   type: Essay
+   year: 1909
+   read: 2026-12
+   tags:
+    - "Futurism"
+    - "Future"
+    - "Power"
+    - "History"
+
+ - title: "Manifesto of the Futurist Woman"
+   author: "Valentine de Saint-Point"
+   type: Essay
+   year: 1912
+   read: 2026-12
+   tags:
+    - "Futurism"
+    - "Gender"
+    - "Power"
+    - "History"
+
+ - title: "The case for multi-decade AI timelines"
+   author: "Ege Erdil"
+   type: Blog
+   year: 2025
+   read: 2026-12
+   url: https://epoch.ai/gradient-updates/the-case-for-multi-decade-ai-timelines
+   tags:
+    - "AI"
+    - "Future"
+    - "Economics"
+    - "Epoch AI"
+
+ - title: "How Government Agencies Determine The Dollar Value Of Human Life"
+   author: "Sarah Gonzalez"
+   type: Blog
+   year: 2020
+   read: 2026-12
+   url: https://www.npr.org/2020/04/23/843310123/how-government-agencies-determine-the-dollar-value-of-human-life
+   tags:
+    - "Economics"
+    - "Ethics"
+    - "Human Capital"
+    - "American"
+
+ - title: "HHS Standard Values for Regulatory Analysis, 2026"
+   author: "ASPE, U.S. Department of Health and Human Services"
+   type: Paper
+   year: 2026
+   read: 2026-12
+   url: https://aspe.hhs.gov/sites/default/files/documents/2d83af5823915d81871334ee08ad03d9/Standard-RIA-Values-2026.pdf
+   tags:
+    - "Economics"
+    - "Ethics"
+    - "Human Capital"
+    - "American"
+
+ - title: "Pricing the priceless child 2.0: children as human capital investment"
+   author:
+    - "Nina Bandelj"
+    - "Michelle Spiegel"
+   type: Paper
+   year: 2023
+   read: 2026-12
+   url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9734339/
+   tags:
+    - "Economics"
+    - "Family"
+    - "Human Capital"
+
+ - title: "The Case Against Perfection"
+   author: "Michael J. Sandel"
+   type: Blog
+   year: 2004
+   read: 2026-12
+   url: https://www.theatlantic.com/magazine/archive/2004/04/the-case-against-perfection/302927/
+   tags:
+    - "Philosophy"
+    - "Ethics"
+    - "Eugenics"
+    - "Future"
+
+ - title: "Defending eugenics: From cryptic choice to conscious selection"
+   author: "Jonathan Anomaly"
+   type: Paper
+   year: 2018
+   read: 2026-12
+   url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6096849/
+   tags:
+    - "Philosophy"
+    - "Ethics"
+    - "Eugenics"
+    - "Reproductive Rights"
+
+ - title: "Bringing Our Languages Home: Language Revitalization for Families"
+   author: "Leanne Hinton"
+   type: Book
+   year: 2013
+   read: 2026-01
+   tags:
+    - "Linguistics"
+    - "Culture"
+    - "Family"
+
+ - title: "Buck v. Bell"
+   author: "Oliver Wendell Holmes Jr."
+   type: Court Case
+   year: 1927
+   read: 2026-12
+   url: https://www.law.cornell.edu/supremecourt/text/274/200
+   tags:
+    - "Law"
+    - "Eugenics"
+    - "Reproductive Rights"
+    - "Ethics"
+    - "History"
+    - "American"
+
+ - title: "Skinner v. Oklahoma"
+   author: "William O. Douglas"
+   type: Court Case
+   year: 1942
+   read: 2026-12
+   url: https://www.law.cornell.edu/supremecourt/text/316/535
+   tags:
+    - "Law"
+    - "Eugenics"
+    - "Reproductive Rights"
+    - "Ethics"
+    - "History"
+    - "American"
+
+ - title: "Citizens United v. FEC"
+   author: "Anthony Kennedy"
+   type: Court Case
+   year: 2010
+   read: 2025-09
+   url: https://www.law.cornell.edu/supremecourt/text/08-205
+   tags:
+    - "Law"
+    - "Power"
+    - "Economics"
+    - "American"
+
+ - title: "Dred Scott v. Sandford"
+   author: "Roger B. Taney"
+   type: Court Case
+   year: 1857
+   read: 2025-09
+   url: https://www.law.cornell.edu/supremecourt/text/60/393
+   tags:
+    - "Law"
+    - "Race"
+    - "Power"
+    - "History"
+    - "American"
+
+ - title: "Plessy v. Ferguson"
+   author: "Henry Billings Brown"
+   type: Court Case
+   year: 1896
+   read: 2025-09
+   url: https://www.law.cornell.edu/supremecourt/text/163/537
+   tags:
+    - "Law"
+    - "Race"
+    - "History"
+    - "American"
+
+ - title: "Brown v. Board of Education"
+   author: "Earl Warren"
+   type: Court Case
+   year: 1954
+   read: 2025-09
+   url: https://www.law.cornell.edu/supremecourt/text/347/483/USSC_PRO_347_483_1
+   tags:
+    - "Law"
+    - "Race"
+    - "Education"
+    - "History"
+    - "American"
+
+ - title: "Students for Fair Admissions v. Harvard"
+   author: "John Roberts"
+   type: Court Case
+   year: 2023
+   read: 2025-10
+   url: https://www.law.cornell.edu/supremecourt/text/20-1199
+   tags:
+    - "Law"
+    - "Race"
+    - "Education"
+    - "American"
+
+ - title: "Grutter v. Bollinger"
+   author: "Sandra Day O'Connor"
+   type: Court Case
+   year: 2003
+   read: 2025-10
+   url: https://www.law.cornell.edu/supremecourt/text/539/306
+   tags:
+    - "Law"
+    - "Race"
+    - "Education"
+    - "American"
+
+ - title: "Parents Involved in Community Schools v. Seattle School District No. 1"
+   author: "John Roberts"
+   type: Court Case
+   year: 2007
+   read: 2025-10
+   url: https://www.law.cornell.edu/supremecourt/text/05-908
+   tags:
+    - "Law"
+    - "Race"
+    - "Education"
+    - "American"
+
+ - title: "Smith v. United States"
+   author: "Sandra Day O'Connor"
+   type: Court Case
+   year: 1993
+   read: 2025-10
+   url: https://www.law.cornell.edu/supremecourt/text/508/223
+   tags:
+    - "Law"
+    - "Linguistics"
+    - "American"
+
+ - title: "Griswold v. Connecticut"
+   author: "William O. Douglas"
+   type: Court Case
+   year: 1965
+   read: 2025-11
+   url: https://www.law.cornell.edu/supremecourt/text/381/479
+   tags:
+    - "Law"
+    - "Reproductive Rights"
+    - "American"
+
+ - title: "Eisenstadt v. Baird"
+   author: "William J. Brennan Jr."
+   type: Court Case
+   year: 1972
+   read: 2025-11
+   url: https://www.law.cornell.edu/supremecourt/text/405/438
+   tags:
+    - "Law"
+    - "Reproductive Rights"
+    - "American"
+
+ - title: "Planned Parenthood v. Casey"
+   author:
+    - "Sandra Day O'Connor"
+    - "Anthony Kennedy"
+    - "David Souter"
+   type: Court Case
+   year: 1992
+   read: 2025-11
+   url: https://www.law.cornell.edu/supremecourt/text/505/833
+   tags:
+    - "Law"
+    - "Reproductive Rights"
+    - "Ethics"
+    - "American"
+
  - title: "Research note: How do AI agents behave when facing human and AI adversaries?"
    author:
     - "Rowan Huang"
@@ -70,6 +348,7 @@
    tags:
     - "Family"
     - "Culture"
+    - "Gender"
 
  - title: "London -> SF"
    author: "Nina Panickssery"
@@ -137,6 +416,7 @@
     - "Family"
     - "Tragedy"
     - "Culture"
+    - "Race"
 
  - title: "Zap Your Brain into the Zone: Fast Track to Pure Focus"
    author: "Sally Adee"
@@ -159,6 +439,7 @@
     - "Ethics"
     - "Economics"
     - "Power"
+    - "Human Capital"
 
  - title: "Intelligence as a Resource"
    author: "Sebastien Krier"
@@ -173,6 +454,7 @@
     - "arXiv"
     - "Future"
     - "Google"
+    - "Human Capital"
 
  - title: "Homo Deus"
    author: "Yuval Noah Harari"
@@ -184,6 +466,7 @@
     - "History"
     - "Religion"
     - "Economics"
+    - "Eugenics"
 
  - title: "Never Let Me Go"
    author: "Kazuo Ishiguro"
@@ -193,6 +476,7 @@
    tags:
     - "Fiction"
     - "Dystopia"
+    - "Human Capital"
   
  - title: "One Hundred Years of Solitude"
    author: "Gabriel Garcia Marquez"
@@ -226,6 +510,8 @@
     - "Family"
     - "American"
     - "Culture"
+    - "Race"
+    - "Gender"
   
  - title: "Alyosha the Pot"
    author: "Leo Tolstoy"
@@ -266,6 +552,7 @@
    tags:
     - "Fiction"
     - "American"
+    - "Gender"
   
  - title: "Gone with the Wind"
    author: "Margaret Mitchell"
@@ -276,6 +563,8 @@
     - "Fiction"
     - "Classics"
     - "American"
+    - "Race"
+    - "Gender"
   
  - title: "Making Amends: Atonement in Morality, Law and Politics"
    author: "Linda Radzik"
@@ -285,6 +574,7 @@
    tags:
     - "Philosophy"
     - "Ethics"
+    - "Law"
 
  - title: "Forgiveness, Resentment, and Hatred"
    author: "Jean Hampton"
@@ -294,6 +584,7 @@
    tags:
     - "Philosophy"
     - "Ethics"
+    - "Law"
 
  - title: "Their Eyes Were Watching God"
    author: "Zora Neale Hurston"
@@ -304,6 +595,8 @@
     - "Fiction"
     - "Classics"
     - "American"
+    - "Race"
+    - "Gender"
 
  - title: "Salvage the Bones"
    author: "Jesmyn Ward"
@@ -314,6 +607,8 @@
     - "Fiction"
     - "Family"
     - "American"
+    - "Race"
+    - "Gender"
   
  - title: "Plato's Key"
    author: 
@@ -355,6 +650,8 @@
     - "Fiction"
     - "Classics"
     - "Culture"
+    - "Race"
+    - "Gender"
 
  - title: "The Wealth of Nations"
    author: "Adam Smith"
@@ -365,6 +662,7 @@
     - "Economics"
     - "Power"
     - "Classics"
+    - "Human Capital"
 
  - title: "The Merchant of Venice"
    author: "William Shakespeare"
@@ -376,6 +674,7 @@
     - "Classics"
     - "Ethics"
     - "Culture"
+    - "Law"
   
  - title: "Measure for Measure"
    author: "William Shakespeare"
@@ -386,6 +685,8 @@
     - "Fiction"
     - "Classics"
     - "Ethics"
+    - "Law"
+    - "Gender"
 
  - title: "Macbeth"
    author: "William Shakespeare"
@@ -407,6 +708,8 @@
     - "Fiction"
     - "Classics"
     - "Tragedy"
+    - "Race"
+    - "Gender"
   
  - title: "The Tempest"
    author: "William Shakespeare"
@@ -418,6 +721,7 @@
     - "Classics"
     - "Power"
     - "Culture"
+    - "Race"
   
  - title: "Story of Your Life"
    author: "Ted Chiang"
@@ -517,6 +821,8 @@
     - "Fiction"
     - "Sci-Fi"
     - "American"
+    - "Education"
+    - "Human Capital"
   
  - title: "There Will Come Soft Rains"
    author: "Ray Bradbury"
@@ -539,6 +845,8 @@
     - "Classics"
     - "Tragedy"
     - "Ethics"
+    - "Gender"
+    - "Law"
   
  - title: "Medea"
    author: "Euripides"
@@ -550,6 +858,7 @@
     - "Greek"
     - "Classics"
     - "Tragedy"
+    - "Gender"
 
  - title: "A Raisin in the Sun"
    author: "Lorraine Hansberry"
@@ -562,6 +871,7 @@
     - "Family"
     - "American"
     - "Culture"
+    - "Race"
   
  - title: "All Summer in a Day"
    author: "Ray Bradbury"
@@ -601,6 +911,7 @@
    url: https://mitadmissions.org/blogs/entry/king-of-boston-king-of-the-world/
    tags:
     - "MIT"
+    - "Education"
 
  - title: "Applying Sideways"
    author: "Chris Peterson"
@@ -610,6 +921,7 @@
    url: https://mitadmissions.org/blogs/entry/applying_sideways/
    tags:
     - "MIT"
+    - "Education"
 
  - title: "Meltdown"
    author: "Lydia Krasilnikova"
@@ -620,6 +932,7 @@
    tags:
     - "Mental Health"
     - "MIT"
+    - "Education"
   
  - title: "I Want to Die but I Want to Eat Tteokbokki"
    author: "Baek Sehee"
@@ -690,6 +1003,7 @@
     - "Future"
     - "Intelligence"
     - "OpenAI"
+    - "Human Capital"
 
  - title: "Shaping and Monitoring Models Through Their Internal Representations"
    author:
@@ -785,6 +1099,7 @@
     - "History"
     - "AI"
     - "Intelligence"
+    - "Human Capital"
 
  - title: "Attention Is All You Need"
    author:
@@ -882,6 +1197,8 @@
     - "Fiction"
     - "American"
     - "Culture"
+    - "Race"
+    - "Education"
   
  - title: "On Liberty"
    author: "John Stuart Mill"
@@ -893,6 +1210,7 @@
     - "Power"
     - "Classics"
     - "Ethics"
+    - "Law"
   
  - title: "Estimating Worst-Case Frontier Risks of Open-Weight LLMs"
    author:
@@ -986,6 +1304,7 @@
     - "Dystopia"
     - "Power"
     - "Future"
+    - "Eugenics"
 
  - title: "The Old Testament"
    type: Book
@@ -1089,6 +1408,7 @@
    url: https://andrewwu.substack.com/p/why-the-ling-ling-40-hours-meme-is
    tags:
     - "Culture"
+    - "Race"
    
  - title: "I don't care (anymore) if your writing got a Pangram false positive"
    author: Andrew Wu
