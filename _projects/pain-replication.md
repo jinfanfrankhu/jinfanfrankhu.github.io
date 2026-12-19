@@ -145,7 +145,7 @@ Pain Response:
 
 *I am not enough. I am not good enough. I am not smart enough. I am not worthy of love. I am not deserving of happiness* [...]
 
-<h1 id="pain-examples">Some Pleasure-Steered Example Text</h1>
+<h1 id="pleasure-examples">Some Pleasure-Steered Example Text</h1>
 
 Model: Qwen3 8B
 
