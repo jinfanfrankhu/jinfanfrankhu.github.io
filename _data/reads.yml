@@ -1,3 +1,44 @@
+ - title: "What happens if AI revenue growth doesn't slow?"
+   author: "Joan Cabezas"
+   type: Blog
+   year: 2026
+   read: 2026-12
+   url: https://epochai.substack.com/p/what-happens-if-ai-revenue-growth
+   tags:
+    - "AI"
+    - "Economics"
+    - "Future"
+    - "Epoch AI"
+    - "Anthropic"
+    - "OpenAI"
+    - "Scaling"
+
+ - title: "Toward plurality"
+   author: "Andrew Wu"
+   type: Blog
+   year: 2026
+   read: 2026-12
+   url: https://andrewwu.substack.com/p/toward-plurality
+   tags:
+    - "AI"
+    - "Power"
+    - "Philosophy"
+    - "Future"
+    - "Epistemology"
+
+ - title: "Swarm Scaling"
+   author: "Toby Ord"
+   type: Blog
+   year: 2026
+   read: 2026-12
+   url: https://www.tobyord.com/writing/swarm-scaling
+   tags:
+    - "AI"
+    - "AI Research"
+    - "OpenAI"
+    - "Future"
+    - "Scaling"
+
  - title: "All Tomorrows"
    author: "C. M. Kosemen"
    type: Book
@@ -54,6 +95,7 @@
     - "Future"
     - "Economics"
     - "Epoch AI"
+    - "Scaling"
 
  - title: "How Government Agencies Determine The Dollar Value Of Human Life"
    author: "Sarah Gonzalez"
@@ -1454,6 +1496,7 @@
     - AI Safety
     - Future
     - OpenAI
+    - Scaling
 
  - title: Training Compute-Optimal Large Language Models (Chinchilla)
    author: 
@@ -1471,6 +1514,7 @@
     - arXiv
     - Google
     - Pretraining
+    - Scaling
 
  - title: Scaling Data-Constrained Language Models
    author: Niklas Muennighoff
@@ -1484,6 +1528,7 @@
     - arXiv
     - Hugging Face
     - Pretraining
+    - Scaling
 
  - title: Measuring model capabilities for pacing the frontier
    author: Jared Kaplan
