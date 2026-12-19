@@ -2,7 +2,7 @@
 layout: project
 title: Can a Computer Tell If You're Gay From Your Voice?
 image: /images/projects/gayvoice/cover.png
-description: With CUNY Queens College | Accepted—Lavender Languages 32 | Accepted—NWAV 54
+description: With CUNY Queens College | Accepted Lavender Languages 32 | Accepted NWAV 54
 permalink: /projects/gay-voice/
 redirect_from:
   - /projects/gay-voice/survey/
