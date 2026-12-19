@@ -57,4 +57,6 @@
   <h2 class="project-title">
     <a href="{{ latest_project.url | relative_url }}">{{ latest_project.title }}</a>
   </h2>
+  <p class="project-date"><time datetime="{{ latest_project.date | date_to_xmlschema }}">{{ latest_project.date | date: "%B %Y" }}</time></p>
+  <p class="project-description">{{ latest_project.description }}</p>
 </div>
