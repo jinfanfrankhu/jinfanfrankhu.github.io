@@ -4,6 +4,8 @@ title: Can a Computer Tell If You're Gay From Your Voice?
 image: /images/projects/gayvoice/cover.png
 description: With CUNY Queens College | Accepted—Lavender Languages 32 | Accepted—NWAV 54
 permalink: /projects/gay-voice/
+redirect_from:
+  - /projects/gay-voice/survey/
 display: true
 date: 2026-04-09
 ---
@@ -34,7 +36,7 @@ According to some statistical testing, (Benjamini-Hochberg FDR, if you're curiou
 
 For perceived score, 10 features passed. In order from strongest to weakest association: "AY_z2", "S_cog_singleton", "S_peak", "S_cog", "Z_peak", "Z_cog", "AE_z2", "AO_z1", "EY_z2", and "AW_z1". Basically, the way people that sound gay pronounce their /s/, /z/, and vowels may be what people are picking up on. Let's keep that in the back of our minds as we go to the other method I used. 
 
-Machine learning time. I used <a href="https://arxiv.org/abs/2110.13900" target="_blank" rel=noreferrer noopener>WavLM</a>, a library developed by Windows, to basically get a numerical representation of "frames" (~40ms chunks) of audio. Then, I trained lightweight ridge and elastic-net models on top, which learned very quickly how to predict perceived score. As expected, it didn't do any better than people did on predicting actual gayness from speech. What's nice about WavLM is that I get to peek at which frames the model looks at / weights more heavily when deciding the predicted score. Awesome! Let's see if it matches up with our predictions from the statistical stuff we did before...
+Machine learning time. I used <a href="https://arxiv.org/abs/2110.13900" target="_blank" rel=noreferrer noopener>WavLM</a>, a library developed by Microsoft, to basically get a numerical representation of "frames" (~40ms chunks) of audio. Then, I trained lightweight ridge and elastic-net models on top, which learned very quickly how to predict perceived score. As expected, it didn't do any better than people did on predicting actual gayness from speech. What's nice about WavLM is that I get to peek at which frames the model looks at / weights more heavily when deciding the predicted score. Awesome! Let's see if it matches up with our predictions from the statistical stuff we did before...
 
 ![Which phone classes each model leans on, ridge vs elastic net]({{ "/images/projects/gayvoice/f25/saliency_phones.png" | relative_url }})
 

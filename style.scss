@@ -521,6 +521,8 @@ ul.custom-post-list,
 
 .project-title { margin: 0.8em 0 0.3em; }
 
+.project-date { margin: 0 0 0.4em; font-size: 0.9em; color: var(--text-secondary); }
+
 .project-description { color: var(--text-secondary); }
 
 /* About */
@@ -542,17 +544,6 @@ ul.custom-post-list,
   .about-container { flex-direction: column; }
   .about-img { width: 100%; max-width: 300px; }
 }
-
-/* Audio samples (project content) */
-
-.audio-grid {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 24px;
-}
-
-.audio-item { text-align: center; }
 
 /* 404 */
 

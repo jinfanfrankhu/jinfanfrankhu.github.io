@@ -48,12 +48,13 @@
 })();
 </script>
 
+{% assign latest_project = site.projects | where: "display", true | sort: "date" | last %}
 <h2>A Recent Project</h2>
 <div class="project-card">
-  <a href="https://jinfanhu.com/projects/gay-voice">
-    <img src="/images/projects/gayvoice/cover.png" alt="Gay voice image" class="project-image"/>
+  <a href="{{ latest_project.url | relative_url }}">
+    <img src="{{ latest_project.image | relative_url }}" alt="{{ latest_project.title }} image" class="project-image"/>
   </a>
   <h2 class="project-title">
-    <a href="https://jinfanhu.com/projects/gay-voice">A Neural Network Informed Study on the Gay Voice</a>
+    <a href="{{ latest_project.url | relative_url }}">{{ latest_project.title }}</a>
   </h2>
 </div>
