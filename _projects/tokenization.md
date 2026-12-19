@@ -13,7 +13,7 @@ tags:
   - "Word2Vec"
   - "Academic"
 keywords: "tokenization, Turkish, Finnish, agglutinative languages, Word2Vec, NLP, machine learning, computational linguistics, named entity recognition"
-date: 2024-06-01
+date: 2025-06-01
 ---
 
 ![Animation of Word2Vec showing 72,000 English words in 3D space]({{ "/images/projects/tokenization/Word2VecVisualization.gif" | relative_url }}){: loading="lazy" width="800" height="600"}
