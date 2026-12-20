@@ -450,11 +450,23 @@ ul.custom-post-list,
   padding: 6px 10px !important;
 }
 
+// Two rows: type + published years, then sort + read dates, so the selects
+// share a width and the two date ranges line up. Tag buttons sit at the right.
 .reads-row {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: auto auto 1fr;
   align-items: center;
   gap: 8px;
+
+  #reads-sort { grid-column: 1; grid-row: 2; }
+  .reads-years + #reads-sort + .reads-years { grid-column: 2; grid-row: 2; }
+  .reads-buttons { grid-column: 3; grid-row: 2; }
+
+  // Too narrow for two columns: wrap freely instead
+  @media (max-width: 560px) {
+    display: flex;
+    flex-wrap: wrap;
+  }
 }
 
 .reads-years {
@@ -463,7 +475,7 @@ ul.custom-post-list,
   gap: 4px;
   color: var(--text-secondary);
 
-  input { width: 6.5em; }
+  input { width: 8.5em; }
 }
 
 #tag-buttons[hidden], #reads-tools[hidden] { display: none; }
