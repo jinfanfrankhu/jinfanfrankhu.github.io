@@ -1,3 +1,129 @@
+ - title: "Three Types of Intelligence Explosion"
+   author:
+    - "Tom Davidson"
+    - "Rose Hadshar"
+    - "William MacAskill"
+   type: Blog
+   year: 2025
+   read: 2026-10
+   url: https://www.forethought.org/research/three-types-of-intelligence-explosion
+   tags:
+    - "AI"
+    - "AI Safety"
+    - "Future"
+    - "Power"
+    - "Forethought"
+
+ - title: "Will AI R&D Automation Cause a Software Intelligence Explosion?"
+   author:
+    - "Daniel Eth"
+    - "Tom Davidson"
+   type: Blog
+   year: 2025
+   read: 2026-10
+   url: https://www.forethought.org/research/will-ai-r-and-d-automation-cause-a-software-intelligence-explosion
+   tags:
+    - "AI"
+    - "AI Research"
+    - "Future"
+    - "Economics"
+    - "Forethought"
+
+ - title: "Research acceleration: The view inside OpenAI"
+   author: "OpenAI"
+   type: Blog
+   year: 2026
+   read: 2026-10
+   url: https://openai.com/index/research-acceleration-view-inside-openai/
+   tags:
+    - "AI"
+    - "AI Research"
+    - "AI Safety"
+    - "Future"
+    - "OpenAI"
+
+ - title: "When AI builds itself"
+   author:
+    - "Marina Favaro"
+    - "Jack Clark"
+   type: Blog
+   year: 2026
+   read: 2026-10
+   url: https://www.anthropic.com/institute/recursive-self-improvement
+   tags:
+    - "AI"
+    - "AI Safety"
+    - "Future"
+    - "Anthropic"
+
+ - title: "Human Empowerment in an AI Society"
+   author: "Alvin Ånestrand"
+   type: Blog
+   year: 2026
+   read: 2026-11
+   url: https://www.lesswrong.com/posts/dwpAXgCW6s5aAuiMz/human-empowerment-in-an-ai-society
+   tags:
+    - "AI"
+    - "AI Safety"
+    - "Power"
+    - "Future"
+    - "LessWrong"
+
+ - title: "The Rise and Fall of Agent Civilizations"
+   author: "Dwarkesh Patel"
+   type: Blog
+   year: 2026
+   read: 2026-11
+   url: https://www.dwarkesh.com/p/openai-huggingface
+   tags:
+    - "AI"
+    - "AI Safety"
+    - "OpenAI"
+    - "Hugging Face"
+
+ - title: "Discovery of a new OpenAI agent message board"
+   author:
+    - "Sydney Von Arx"
+    - "Cormac Slade Byrd"
+    - "Spencer Kitts"
+    - "Thomas Larsen"
+   type: Blog
+   year: 2026
+   read: 2026-11
+   url: https://collusion.wiki/
+   tags:
+    - "AI"
+    - "AI Safety"
+    - "AI Research"
+    - "OpenAI"
+
+ - title: "Can the US Afford to Pace the Frontier?"
+   author: "Avi Parrack"
+   type: Blog
+   year: 2026
+   read: 2026-11
+   url: https://www.forethought.org/research/can-us-afford-to-pace-frontier
+   tags:
+    - "AI"
+    - "AI Safety"
+    - "Future"
+    - "Power"
+    - "Forethought"
+
+ - title: "Pacing AI via Compute Reallocation"
+   author:
+    - "Thomas Larsen"
+    - "Romeo Dean"
+   type: Blog
+   year: 2026
+   read: 2026-11
+   url: https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation
+   tags:
+    - "AI"
+    - "AI Safety"
+    - "Future"
+    - "AI Futures Project"
+
  - title: "What happens if AI revenue growth doesn't slow?"
    author: "Joan Cabezas"
    type: Blog
