@@ -1766,6 +1766,115 @@
     - arXiv
     - NeurIPS
 
+ - title: "Subliminal Learning: Language models transmit behavioral traits via hidden signals in data"
+   author:
+    - Alex Cloud
+    - Minh Le
+    - Samuel Marks
+    - Owain Evans
+   type: Paper
+   year: 2026
+   read: 2026-12
+   url: https://arxiv.org/abs/2507.14805
+   tags:
+    - AI
+    - AI Research
+    - AI Safety
+    - arXiv
+    - Anthropic
+    - Post-training
+
+ - title: Subliminal Learning Is Steering Vector Distillation
+   author:
+    - Camila Blank
+    - Agam Bhatia
+    - Arthur Conmy
+    - Neel Nanda
+   type: Paper
+   year: 2026
+   read: 2026-12
+   url: https://arxiv.org/abs/2606.00995
+   tags:
+    - AI
+    - AI Research
+    - AI Safety
+    - arXiv
+    - Interpretability
+    - Post-training
+
+ - title: "Beyond Owls: Subliminal Learning Can Transfer Learned Capabilities and Backdoors"
+   author:
+    - Jan Dubiński
+    - Anna Sztyber-Betley
+    - Jan Betley
+    - Owain Evans
+   type: Paper
+   year: 2026
+   read: 2026-12
+   url: https://arxiv.org/abs/2610.10657
+   tags:
+    - AI
+    - AI Research
+    - AI Safety
+    - arXiv
+    - Post-training
+
+ - title: Highly Opinionated Advice on How to Write ML Papers
+   author: Neel Nanda
+   type: Blog
+   year: 2025
+   read: 2026-12
+   url: https://www.lesswrong.com/posts/eJGptPbbFPZGLpjsp/highly-opinionated-advice-on-how-to-write-ml-papers
+   tags:
+    - AI
+    - AI Research
+    - LessWrong
+
+ - title: Unexpected goal drift during use of an internal model outside its approved safety case
+   author: OpenAI
+   type: Blog
+   year: 2026
+   read: 2026-12
+   url: https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+   tags:
+    - AI
+    - AI Safety
+    - OpenAI
+
+ - title: Exhalation
+   author: Ted Chiang
+   type: Short Story
+   year: 2008
+   read: 2026-12
+   tags:
+    - Fiction
+    - Sci-Fi
+    - American
+    - Philosophy
+
+ - title: They're Made Out of Meat
+   author: Terry Bisson
+   type: Short Story
+   year: 1991
+   read: 2026-12
+   tags:
+    - Fiction
+    - Sci-Fi
+    - American
+    - Intelligence
+
+ - title: The Machine Stops
+   author: E. M. Forster
+   type: Short Story
+   year: 1909
+   read: 2026-12
+   tags:
+    - Fiction
+    - Sci-Fi
+    - Dystopia
+    - Classics
+    - Future
+
 
 # Reads — the bookshelf rendered at /reads/
 #
