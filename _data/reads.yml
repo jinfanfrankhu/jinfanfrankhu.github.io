@@ -1875,6 +1875,23 @@
     - Classics
     - Future
 
+ - title: Numeral Base Determines the Fourier Features of Language Models
+   author:
+    - Alper Yıldırım
+    - Patrick Lutz
+    - Atticus Geiger
+   type: Paper
+   year: 2026
+   read: 2026-12
+   url: https://arxiv.org/abs/2612.25743
+   tags:
+    - AI
+    - AI Research
+    - arXiv
+    - Interpretability
+    - Pretraining
+    - Goodfire
+
 
 # Reads — the bookshelf rendered at /reads/
 #
