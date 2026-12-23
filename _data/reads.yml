@@ -1892,6 +1892,53 @@
     - Pretraining
     - Goodfire
 
+ - title: what of us remains
+   author: Sophie Wang
+   type: Blog
+   year: 2026
+   read: 2026-12
+   url: https://www.sophielwang.com/blog/remains
+   tags:
+    - AI
+    - Future
+    - Philosophy
+
+ - title: Mother Is Mothering
+   author: Claire Wang
+   type: Blog
+   year: 2026
+   read: 2026-12
+   url: https://claireywang.substack.com/p/mother-is-mothering
+   tags:
+    - Religion
+    - Gender
+    - Family
+    - Culture
+
+ - title: Here Is New York
+   author: E. B. White
+   type: Essay
+   year: 1949
+   read: 2026-12
+   tags:
+    - American
+    - Classics
+    - Culture
+
+ - title: "Poisonless Poisoning: Inducing Backdoors via Inconspicuous Edits to Clean Data"
+   author:
+    - Helena Casademunt
+    - Owain Evans
+   type: Paper
+   year: 2026
+   read: 2026-12
+   url: https://truthful.ai/papers/poisonless-poisoning/
+   tags:
+    - AI
+    - AI Research
+    - AI Safety
+    - Post-training
+
 
 # Reads — the bookshelf rendered at /reads/
 #
