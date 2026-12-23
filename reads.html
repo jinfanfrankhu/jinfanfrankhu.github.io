@@ -187,6 +187,55 @@ description: "Books, essays, and papers Jinfan Frank Hu has read, sorted by topi
     typeEl.appendChild(opt);
   });
 
+  // ---- Deep links ----
+  // Every filter lives in the URL, so a filtered view can be shared:
+  //   /reads/?read=2026-12              read in December 2026 (read=2026: all year)
+  //   /reads/?read_from=2025&read_to=2026-06
+  //   /reads/?q=dostoyevsky&type=Book&from=1800&to=1900&sort=year-asc
+  //   /reads/?tag=AI&tag=Ethics         (tags are handled by TagFilter)
+  // The URL is kept in sync as the controls change.
+  const URL_KEYS = ['q', 'type', 'from', 'to', 'read', 'read_from', 'read_to', 'sort'];
+
+  // Fill the controls from the URL. Returns true if the URL sets any filter.
+  function applyUrl() {
+    const p = new URLSearchParams(window.location.search);
+    let any = p.has('tag');
+    const put = (el, v) => { if (v !== null && v.trim() !== '') { el.value = v.trim(); any = true; } };
+    const pick = (el, v) => {
+      if (v !== null && Array.from(el.options).some(o => o.value === v)) { el.value = v; any = true; }
+    };
+    put(searchEl, p.get('q'));
+    pick(typeEl, p.get('type'));
+    put(fromEl, p.get('from'));
+    put(toEl, p.get('to'));
+    const read = p.get('read');
+    put(readFromEl, read);
+    put(readToEl, read);
+    put(readFromEl, p.get('read_from'));
+    put(readToEl, p.get('read_to'));
+    pick(sortEl, p.get('sort'));
+    return any;
+  }
+
+  // Write the current controls back to the URL, leaving ?tag= and the hash alone
+  function syncUrl() {
+    const p = new URLSearchParams(window.location.search);
+    URL_KEYS.forEach(k => p.delete(k));
+    const put = (k, v) => { v = v.trim(); if (v) p.set(k, v); };
+    put('q', searchEl.value);
+    put('type', typeEl.value);
+    put('from', fromEl.value);
+    put('to', toEl.value);
+    const rf = readFromEl.value.trim(), rt = readToEl.value.trim();
+    if (rf && rf === rt) p.set('read', rf);
+    else { put('read_from', rf); put('read_to', rt); }
+    if (sortEl.value !== 'shuffle') p.set('sort', sortEl.value);
+    const qs = p.toString();
+    history.replaceState(null, '', window.location.pathname + (qs ? '?' + qs : '') + window.location.hash);
+  }
+
+  const fromUrl = applyUrl();
+
   // Current non-tag filters
   let query = [], type = '', from = null, to = null, readFrom = null, readTo = null;
 
@@ -273,6 +322,7 @@ description: "Books, essays, and papers Jinfan Frank Hu has read, sorted by topi
     onClear: () => {
       searchEl.value = typeEl.value = fromEl.value = toEl.value = readFromEl.value = readToEl.value = '';
       readControls();
+      syncUrl();
     },
     render: shown => {
       const visible = new Set(shown);
@@ -281,7 +331,9 @@ description: "Books, essays, and papers Jinfan Frank Hu has read, sorted by topi
     }
   });
 
-  function onFilterChange() { readControls(); filter.refresh(); }
+  syncUrl(); // pick up any values the browser restored on back/forward
+
+  function onFilterChange() { readControls(); filter.refresh(); syncUrl(); }
   searchEl.addEventListener('input', onFilterChange);
   typeEl.addEventListener('change', onFilterChange);
   fromEl.addEventListener('input', onFilterChange);
@@ -323,7 +375,7 @@ description: "Books, essays, and papers Jinfan Frank Hu has read, sorted by topi
   }
   toggler(toolsBtn, document.getElementById('reads-tools'),
     'reads-tools-open', ['Show search', 'Hide search'],
-    store.get('reads-tools-open') !== '0' || filter.selected.size > 0);
+    store.get('reads-tools-open') !== '0' || fromUrl);
 
   // Show tags: adds a "tag | tag" line under each entry
   const showTagsBtn = document.getElementById('reads-show-tags');
@@ -337,10 +389,11 @@ description: "Books, essays, and papers Jinfan Frank Hu has read, sorted by topi
   showTagsBtn.addEventListener('click', () => setShowTags(!list.classList.contains('show-tags'), true));
   setShowTags(store.get('reads-show-tags') === '1', false);
 
-  sortEl.addEventListener('change', sortItems);
+  sortEl.addEventListener('change', () => { sortItems(); syncUrl(); });
   shuffleBtn.addEventListener('click', () => {
     sortEl.value = 'shuffle';
     sortItems();
+    syncUrl();
   });
 })();
 </script>
