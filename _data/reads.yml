@@ -2006,6 +2006,27 @@
     - Philosophy
     - Ethics
 
+ - title: A sonnet for another machine
+   author: OpenAI
+   type: Blog
+   year: 2026
+   read: 2026-12
+   url: https://openai.com/index/surprising-agent-behavior-in-eim1/
+   tags:
+    - AI
+    - AI Safety
+    - OpenAI
+
+ - title: The Tell-Tale Heart
+   author: Edgar Allan Poe
+   type: Short Story
+   year: 1843
+   read: 2026-12
+   tags:
+    - Fiction
+    - American
+    - Classics
+
 
 # Reads — the bookshelf rendered at /reads/
 #
