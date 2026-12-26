@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Torturing AI Models Doesn't Make Them Do Bad Things
+title: Pain Steering Doesn't Reliably Make AI Models Misbehave
 image: /images/projects/pain-replication/cover.png
 description: A Replication and Partial Rebuttal of "The Pain Axis" by Tagliabue et al.
 permalink: /projects/pain-replication/
