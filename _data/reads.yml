@@ -2026,6 +2026,7 @@
     - Fiction
     - American
     - Classics
+
  - title: Evil Attractor States in LLMs
    author: Matthew Korpman
    type: Blog
@@ -2097,6 +2098,7 @@
     - arXiv
     - Interpretability
     - Chain of Thought
+    - Steganography
 
  - title: Learning Steganography Is Easy, Learning Steganographic Reasoning Is Hard
    author:
@@ -2116,6 +2118,7 @@
     - AAAI
     - Interpretability
     - Chain of Thought
+    - Steganography
 
  - title: Chain-of-Thought Reasoning In The Wild Is Not Always Faithful
    author:
@@ -2170,6 +2173,88 @@
     - Post-training
     - Interpretability
     - Chain of Thought
+    - Steganography
+
+ - title: "Hide and Seek in Embedding Space: Geometry-based Steganography and Detection in Large Language Models"
+   author:
+    - Charles Westphal
+    - Keivan Navaie
+    - Fernando E. Rosas
+   type: Paper
+   year: 2026
+   read: 2026-12
+   url: https://arxiv.org/abs/2601.22818
+   tags:
+    - AI
+    - AI Research
+    - AI Safety
+    - arXiv
+    - Interpretability
+    - Post-training
+    - Steganography
+
+ - title: "TrojanStego: Your Language Model Can Secretly Be A Steganographic Privacy Leaking Agent"
+   author:
+    - Dominik Meier
+    - Jan Philip Wahle
+    - Paul Röttger
+    - Terry Ruas
+    - Bela Gipp
+   type: Paper
+   year: 2025
+   read: 2026-12
+   url: https://arxiv.org/abs/2505.20118
+   tags:
+    - AI
+    - AI Research
+    - AI Safety
+    - arXiv
+    - Post-training
+    - EMNLP
+    - Steganography
+
+ - title: "Now You (Still) See Me: Detecting Evasive Steganographic Payloads in LLMs"
+   author:
+    - Charles Westphal
+    - Timothy Douglas
+    - Keivan Navaie
+    - Tiago Pimentel
+    - Fernando E. Rosas
+   type: Paper
+   year: 2026
+   read: 2026-12
+   url: https://arxiv.org/abs/2606.09411
+   tags:
+    - AI
+    - AI Research
+    - AI Safety
+    - arXiv
+    - Interpretability
+    - Post-training
+    - Steganography
+
+ - title: to St. Anthony and my mom
+   author: Rebecca Koleth
+   type: Blog
+   year: 2026
+   read: 2026-12
+   url: https://rebeccakoleth.github.io/2026/12/27/to-st-anthony-and-my-mom/
+   tags:
+    - Religion
+    - Family
+    - Culture
+
+ - title: The Merchant and the Alchemist's Gate
+   author: Ted Chiang
+   type: Short Story
+   year: 2007
+   read: 2026-12
+   tags:
+    - Fiction
+    - Sci-Fi
+    - American
+    - Philosophy
+    - Religion
 
 
 # Reads — the bookshelf rendered at /reads/
