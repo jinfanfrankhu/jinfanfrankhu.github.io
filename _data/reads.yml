@@ -2026,6 +2026,150 @@
     - Fiction
     - American
     - Classics
+ - title: Evil Attractor States in LLMs
+   author: Matthew Korpman
+   type: Blog
+   year: 2026
+   read: 2026-12
+   url: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms
+   tags:
+    - AI
+    - AI Safety
+    - LessWrong
+
+ - title: "Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety"
+   author:
+    - Tomek Korbak
+    - Mikita Balesni
+    - Yoshua Bengio
+    - Bowen Baker
+    - Rohin Shah
+    - Vlad Mikulik
+   type: Paper
+   year: 2025
+   read: 2026-12
+   url: https://arxiv.org/abs/2507.11473
+   tags:
+    - AI
+    - AI Safety
+    - arXiv
+    - OpenAI
+    - Anthropic
+    - Interpretability
+    - Chain of Thought
+
+ - title: Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation
+   author:
+    - Bowen Baker
+    - Joost Huizinga
+    - Leo Gao
+    - Jakub Pachocki
+    - David Farhi
+   type: Paper
+   year: 2025
+   read: 2026-12
+   url: https://arxiv.org/abs/2503.11926
+   tags:
+    - AI
+    - AI Research
+    - AI Safety
+    - arXiv
+    - OpenAI
+    - Post-training
+    - Interpretability
+    - Chain of Thought
+
+ - title: Early Signs of Steganographic Capabilities in Frontier LLMs
+   author:
+    - Artur Zolkowski
+    - Kei Nishimura-Gasparian
+    - Robert McCarthy
+    - Roland S. Zimmermann
+    - David Lindner
+   type: Paper
+   year: 2025
+   read: 2026-12
+   url: https://arxiv.org/abs/2507.02737
+   tags:
+    - AI
+    - AI Research
+    - AI Safety
+    - arXiv
+    - Interpretability
+    - Chain of Thought
+
+ - title: Learning Steganography Is Easy, Learning Steganographic Reasoning Is Hard
+   author:
+    - Julian Schulz
+    - Lukas Fülle
+    - Rieke Fruengel
+   type: Paper
+   year: 2026
+   read: 2026-12
+   url: https://arxiv.org/abs/2609.39838
+   tags:
+    - AI
+    - AI Research
+    - AI Safety
+    - arXiv
+    - Post-training
+    - AAAI
+    - Interpretability
+    - Chain of Thought
+
+ - title: Chain-of-Thought Reasoning In The Wild Is Not Always Faithful
+   author:
+    - Iván Arcuschin
+    - Jett Janiak
+    - Senthooran Rajamanoharan
+    - Neel Nanda
+    - Arthur Conmy
+   type: Paper
+   year: 2026
+   read: 2026-12
+   url: https://arxiv.org/abs/2503.08679
+   tags:
+    - AI
+    - AI Research
+    - AI Safety
+    - arXiv
+    - ICML
+    - Interpretability
+    - Chain of Thought
+
+ - title: the case for CoT unfaithfulness is overstated
+   author: nostalgebraist
+   type: Blog
+   year: 2024
+   read: 2026-12
+   url: https://www.lesswrong.com/posts/HQyWGE2BummDCc2Cx/the-case-for-cot-unfaithfulness-is-overstated
+   tags:
+    - AI
+    - AI Safety
+    - LessWrong
+    - Interpretability
+    - Chain of Thought
+
+ - title: Large language models can learn and generalize steganographic chain-of-thought under process supervision
+   author:
+    - Joey Skaf
+    - Luis Ibanez-Lissen
+    - Robert McCarthy
+    - David Lindner
+    - Puria Radmard
+   type: Paper
+   year: 2025
+   read: 2026-12
+   url: https://arxiv.org/abs/2506.01926
+   tags:
+    - AI
+    - AI Research
+    - AI Safety
+    - arXiv
+    - NeurIPS
+    - Post-training
+    - Interpretability
+    - Chain of Thought
 
 
 # Reads — the bookshelf rendered at /reads/
