@@ -1203,6 +1203,7 @@
     - "AI Safety"
     - "Interpretability"
     - "Goodfire"
+    - "Steering"
 
  - title: "Neural Networks Are Already Clean"
    author: "Nick Cammarata"
@@ -1801,6 +1802,7 @@
     - arXiv
     - Interpretability
     - Post-training
+    - Steering
 
  - title: "Beyond Owls: Subliminal Learning Can Transfer Learned Capabilities and Backdoors"
    author:
@@ -2255,6 +2257,129 @@
     - American
     - Philosophy
     - Religion
+
+ - title: "Monitorability Is Trainable: Post-Training for Chain-of-Thought Monitorability"
+   author:
+    - Usman Anwar
+    - Tim Bakker
+    - Christos Louizos
+    - David Krueger
+   type: Paper
+   year: 2026
+   read: 2026-12
+   url: https://arxiv.org/abs/2610.29734
+   tags:
+    - AI
+    - AI Research
+    - AI Safety
+    - arXiv
+    - Post-training
+    - Interpretability
+    - Chain of Thought
+
+ - title: Emergent Misalignment Recruits a Pre-existing Persona Subspace
+   author: Mohammed Suhail B Nadaf
+   type: Paper
+   year: 2026
+   read: 2026-12
+   url: https://arxiv.org/abs/2607.21356
+   tags:
+    - AI
+    - AI Research
+    - AI Safety
+    - arXiv
+    - Interpretability
+    - Post-training
+
+ - title: "BLOCK-EM: Preventing Emergent Misalignment via Latent Blocking"
+   author:
+    - Muhammed Ustaomeroglu
+    - Guannan Qu
+   type: Paper
+   year: 2026
+   read: 2026-12
+   url: https://arxiv.org/abs/2602.00767
+   tags:
+    - AI
+    - AI Research
+    - AI Safety
+    - arXiv
+    - ICML
+    - Interpretability
+    - Post-training
+
+ - title: "The Obfuscation Atlas: Mapping Where Honesty Emerges in RLVR with Deception Probes"
+   author:
+    - Mohammad Taufeeque
+    - Stefan Heimersheim
+    - Adam Gleave
+    - Chris Cundy
+   type: Paper
+   year: 2026
+   read: 2026-12
+   url: https://arxiv.org/abs/2602.15515
+   tags:
+    - AI
+    - AI Research
+    - AI Safety
+    - arXiv
+    - ICML
+    - Interpretability
+    - Post-training
+    - FAR.AI
+
+ - title: Steered LLM Activations are Non-Surjective
+   author:
+    - Aayush Mishra
+    - Daniel Khashabi
+    - Anqi Liu
+   type: Paper
+   year: 2026
+   read: 2026-12
+   url: https://arxiv.org/abs/2604.09839
+   tags:
+    - AI
+    - AI Research
+    - AI Safety
+    - arXiv
+    - ICLR
+    - Interpretability
+    - Steering
+
+ - title: Belief Dynamics Reveal the Dual Nature of In-Context Learning and Activation Steering
+   author:
+    - Eric Bigelow
+    - Daniel Wurgaft
+    - Noah Goodman
+    - Tomer Ullman
+    - Ekdeep Singh Lubana
+   type: Paper
+   year: 2025
+   read: 2026-12
+   url: https://arxiv.org/abs/2511.00617
+   tags:
+    - AI
+    - AI Research
+    - arXiv
+    - Interpretability
+    - Goodfire
+    - Steering
+
+ - title: "Steer Like the LLM: Activation Steering that Mimics Prompting"
+   author:
+    - Geert Heyman
+    - Frederik Vandeputte
+   type: Paper
+   year: 2026
+   read: 2026-12
+   url: https://arxiv.org/abs/2605.03907
+   tags:
+    - AI
+    - AI Research
+    - arXiv
+    - ICML
+    - Interpretability
+    - Steering
 
 
 # Reads — the bookshelf rendered at /reads/
