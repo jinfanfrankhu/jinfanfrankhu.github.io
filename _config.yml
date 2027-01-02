@@ -18,10 +18,10 @@ avatar: /images/MittensYawning.png
 # Newsletter (Kit): form ID for the signup form. Leave blank to hide the form.
 kit_form_id: "10328651"
 
-# Footer text links (GitHub, LinkedIn, X) are built from these usernames
+# Footer text links (Email, GitHub, LinkedIn, X) are built from these usernames
 footer-links:
   dribbble:
-  email:
+  email: jinfanfrank@gmail.com
   facebook:
   flickr:
   github: jinfanfrankhu
