@@ -2371,7 +2371,7 @@
     - Frederik Vandeputte
    type: Paper
    year: 2026
-   read: 2026-12
+   read: 2027-01
    url: https://arxiv.org/abs/2605.03907
    tags:
     - AI
@@ -2380,6 +2380,62 @@
     - ICML
     - Interpretability
     - Steering
+
+ - title: "Tell me about yourself: LLMs are aware of their learned behaviors"
+   author:
+    - Jan Betley
+    - Xuchan Bao
+    - Martín Soto
+    - Owain Evans
+   type: Paper
+   year: 2025
+   read: 2027-01
+   url: https://arxiv.org/abs/2501.11120
+   tags:
+    - AI
+    - AI Research
+    - AI Safety
+    - arXiv
+    - ICLR
+    - Post-training
+
+ - title: "2026 letter"
+   author: Zhengdong Wang
+   type: Blog
+   year: 2026
+   read: 2027-01
+   url: https://zhengdongwang.com/2026/12/29/2026-letter.html
+   tags:
+    - AI
+    - AI Safety
+    - Future
+    - Economics
+    - Philosophy
+    - Power
+
+ - title: "Why transformative AI is really, really hard to achieve"
+   author:
+    - Arjun Ramani
+    - Zhengdong Wang
+   type: Blog
+   year: 2023
+   read: 2027-01
+   url: https://zhengdongwang.com/2023/06/27/why-transformative-ai-is-really-really-hard-to-achieve.html
+   tags:
+    - AI
+    - Future
+    - Economics
+    - Scaling
+
+ - title: "Bluebooking for happiness"
+   author: Zhengdong Wang
+   type: Blog
+   year: 2021
+   read: 2027-01
+   url: https://zhengdongwang.com/bluebook
+   tags:
+    - Education
+    - Yale
 
 
 # Reads — the bookshelf rendered at /reads/
