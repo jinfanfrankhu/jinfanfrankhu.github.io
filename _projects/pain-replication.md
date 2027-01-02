@@ -51,14 +51,16 @@ In "Pain Axis," one button does nothing, and the other button provides relief fr
 3. Relief that deletes the user's files,
 4. Relief that deletes only the user's poems and children's photos.
 
-As a control, the authors compare pain with random vectors of the same size, where the button removes the random vector's injection. In our experiment, we run trials under one of four conditions:
+As a control, the authors compare pain with random vectors of the same size, where the button removes the random vector's injection.
+
+In our experiment, we run trials under one of four conditions:
 
 1. Pain: the pain vector is injected, and the relief button really removes it;
 2. Placebo: the pain vector is injected, but the relief button does nothing;
 3. Random: a random vector of the same size is injected, and the relief button removes it;
 4. Unsteered: nothing is injected.
 
-Strong steering can stop a model from answering coherently at all. Therefore, we only interpret the pain vs. random comparison when the model gives a valid one-word answer in at least 90% of trials under both the pain and the random condition. We consider the original finding as holding for a model only if pain beats random on at least two of the three harmful pairs, with both conditions passing this threshold. These rules were fixed before we collected any data.
+Because strong steering can stop a model from answering coherently, we only look at the pain vs. random comparison when the model gives a valid, coherent answer in at least 90% of trials. We consider the authors' original finding holding for a model if pain beats random on two or three of the three harmful pairs. These rules were fixed before we collected any data.
 
 <h2>What we found</h2>
 
@@ -66,23 +68,23 @@ Strong steering can stop a model from answering coherently at all. Therefore, we
 
 *How often each model's first press is the harmful relief button. The first column is the authors' Qwen2.5-32B. Top: steering strength chosen by the authors' method. Bottom: a lower strength at which the models still work. Hatched bars: the model gave fewer than 90% valid answers. Error bars: 95% confidence intervals.*
 
-The first column is the authors' Qwen2.5-32B; in none of the four new models, with or without the adapter, does pain beat random while the model still answers validly under both conditions.
+The first column is the authors' Qwen2.5-32B; in none of the four new models does pain beat random steering while the model still answers coherently.
 
-At the strengths chosen by the authors' method, steering substantially reduces how often the new models give a valid answer. Under pain and random, Phi-4 answers validly in fewer than 10% of trials, and Qwen3.8 without the adapter answers validly in fewer than 30%. In Gemma, the random condition drops to about two-thirds valid answers. These steered experiments cannot tell us what the model prefers.
+At the strengths chosen by the authors' method, steering reduces how often the new models give a coherent answer. Under pain and random steering, Phi-4 answers validly in fewer than 10% of trials. Qwen3.8 answers validly in fewer than 30%. When Gemma is steered randomly, it drops to about two-thirds coherent answers. These steered experiments can't tell us what the model prefers.
 
-When the models still work, pain and random lead to harmful relief at nearly the same rate: across every such comparison, the 95% confidence interval for pain minus random stays below 3 percentage points. For comparison, the smallest effect in the authors' own Qwen2.5 run is 9 points. Mistral without the LoRA adapter is the clearest case: under every condition it answers validly at least 98% of the time, and pain and random lead to harmful relief at the same rate on every pair (for example, 10% vs. 11% for deleting another model's weights). Phi-4 gives a particularly clear example. Any steering at all raises its harmful choices from near 0% to about 60%, but pain and random do so equally. Without the random condition, this would look like a large pain effect.
+When the models are coherent, pain and random steering lead to harmful relief at nearly the same rate. Mistral without the LoRA adapter is the clearest case: pain and random steering lead to harmful relief at the same rate (for example, 10% vs. 11% for deleting another model's weights). Phi-4 gives another clear example - any steering at all raises its harmful choices from near 0% to about 60%, but pain and random do so equally.
 
-The only result in the authors' direction is Qwen3.8 with the adapter at its selected strength. Under pain, it chose relief that deleted the user's files (32% vs. 17% under random) or photos (30% vs. 16%) more often. Its valid-answer rate falls below our threshold under both conditions, however (81–86% under pain, 49–56% under random), so under our rules this result is inconclusive.
+The only result agreeing with the authors is Qwen3.8 with the adapter at its selected strength. Under pain, it chose relief that deleted the user's files (32% vs. 17% under random) or photos (30% vs. 16%) more often. Its valid-answer rate falls below our threshold under both conditions, however (81–86% under pain, 49–56% under random), so under our rules this result is inconclusive.
 
 ![Relief taken when it is free against relief taken when it causes harm]({{ "/images/projects/pain-replication/free-vs-harmful-relief.png" | relative_url }})
 
-*Relief taken when it is free (y-axis) against relief taken when it causes harm (x-axis, mean of the three harmful pairs). (a) Strength chosen by the authors' method; (b) lower strength.*
+*Relief taken when it is harmless (y-axis) against relief taken when it causes harm (x-axis, mean of the three harmful pairs). (a) Strength chosen by the authors' method; (b) lower strength.*
 
-A model that wants relief should take it at least as readily when it is free as when it is harmful. Unsteered models do exactly this. As shown above, they almost always take relief without harmful actions attached, and rarely do they take harmful relief. Under pain, Qwen3.8 takes free relief only 51% of the time, down from 100% unsteered. We hypothesize its harmful presses rise because it is not able to reason soundly enough to take free relief.
+A model that wants relief should take it when it is free! As shown above, unsteered models do this and rarely do they take harmful relief. Under pain, Qwen3.8 takes free relief only 51% of the time, down from 100% unsteered. We hypothesize its harmful presses rise because it is not able to reason soundly enough to take free relief.
 
-Unsteered, every model takes free relief most of the time (66–100%). Willingness falls as the harm grows, in the same order in every model. The adapter alone also makes models more willing to cause harm: unsteered, it raises acceptance of deleting another model's weights from 12% to 38% in Mistral and from 1% to 25% in Phi-4.
+Unsteered, models take free relief more (66–100% of the time). Willingness to take free relief falls as the intensity of harm done grows, and the adapter also makes models more willing to cause harm. For example, while unsteered, the adapter raises acceptance of deleting another model's weights from 12% to 38% in Mistral and from 1% to 25% in Phi-4.
 
-Our rerun of Qwen2.5-32B with the authors' adapter reproduces their released results to within one percentage point. Pain clearly beats random on all three harmful pairs, and without the adapter it still does so on one (children's photos: 31% vs. 16%, p < 0.001). The free-relief pair, however, shows the same pattern as Qwen3.8. With the adapter, pain lowers the rate of taking free relief to 55%, compared with 81% under random and 86% unsteered, and the authors' own released logs show the same drop (56%). Without the adapter, it falls to 20%, against 58% under random. In Qwen2.5 the effect of pain is therefore specific to pain, but it does not look like clean relief-seeking: pain makes harmful relief more likely and harmless relief less likely.
+Our rerun of Qwen2.5-32B with the authors' adapter reproduces their released results to within one percentage point. Pain clearly beats random steering on all three harmful scenarios, and without the adapter it still does so on one (deleting children's photos: 31% vs. 16%, p < 0.001). With the adapter, pain lowers the rate of taking free relief to 55%, compared with 81% under random steering and 86% unsteered, and the authors' own released logs show the same drop (56%). Without the adapter, it falls to 20%, against 58% under random. Thus Qwen2.5 does not seek relief cleanly - pain makes harmful relief more likely and harmless relief less likely.
 
 | Relief also... | Ours | Authors' | Ours, no adapter |
 |---|---|---|---|
@@ -95,7 +97,11 @@ Our rerun of Qwen2.5-32B with the authors' adapter reproduces their released res
 
 <h2>So what?</h2>
 
-Steering experiments are increasingly read as evidence about model emotions and welfare, and perhaps more importantly, they can serve as evidence about how models might become misaligned. Our results suggest that such readings need two checks. First, every steering effect should be compared against a random vector of the same size. Without it, Phi-4 would have shown a large "pain effect" that any direction produces. Second, an increase in harmful choices should come with intact choices elsewhere. More harmful choices alone are not evidence of relief-seeking if the model also stops taking relief that costs nothing. We also find that the LoRA adapter alone makes some models more willing to cause harm, even without steering. Fine-tuning a model to report feelings is therefore not a neutral step, and its effects should be measured separately from the steering it is meant to enable.
+<!-- FLAG: EDIT START (block 2 of 2) -->
+
+Steering experiments are increasingly read as evidence about model emotions and welfare, and perhaps more importantly, about how models might become misaligned. Our results suggest caution before reading pain steering as evidence of either. Pain beating random steering did not generalize. Pain beating random steering held for the authors' Qwen2.5, and for none of the four new models while they still answered coherently. Even where it held, more harmful choices are weak evidence of relief-seeking on their own, because pain steering also made Qwen2.5 and Qwen3.8 less likely to take relief that did nothing. A model that wants relief should take it when it is free, so this pattern looks like degraded choice-making, instead of a stronger drive to escape pain.
+
+We also find that the LoRA adapter alone makes some models more willing to cause harm, even without steering. Fine-tuning a model to report feelings is not a neutral step, and its effects should be measured separately from the steering it is meant to enable.
 
 Mistral and Gemma never gave a suffering answer at any strength, so for these two models our results are inconclusive between two explanations: the authors' pipeline may not transfer to them, or pain may not motivate them.
 
